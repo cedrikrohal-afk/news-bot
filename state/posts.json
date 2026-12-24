@@ -48,12 +48,57 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nParkovanie v Bratislave cez aplikácie ParkDots alebo EasyPark bude od januára 2027 drahšie. Firmy si chcú zaplatiť za sprostredkovanie platby. Najviac to zasiahne krátkodobé parkovanie. Používaš v meste mobilné aplikácie na parkovanie?\n\nZdroj: autoviny.sk\n\n#bratislava #parkovanie #auto #mesto #poplatky\n\n🔎 https://www.autoviny.sk/novinky/2820113/problem-v-bratislave-parkovanie",
    "tg_id": 4
+  },
+  "motoradar-491b94c1": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798147429.6466784,
+   "link": "https://www.autoviny.sk/novinky/2820222/stellantis-volkswagen-volvo-2027",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-491b94c1.jpg",
+   "kicker": "Autovýroba",
+   "headline": "Zmeny v automobilkej na Slovensku",
+   "sub": "Stellantis aj Audi uvažujú o presunutí výroby do zahraničia. Volvo zase rozbieha závod pri Košiciach",
+   "caption": "Výroba áut na Slovensku sa môže výrazne zmeniť. Stellantis aj Audi uvažujú o presunutí výroby do zahraničia, zatiaľ čo Volvo rozbieha nový závod pri Košiciach. Budúcnosť trnavských a bratislavských liniek je teda neistá. Čo si o tom myslíš?\n\nZdroj: autoviny.sk\n\n#autovyna #slovensko #stellantis #audi #volvo #priemysel",
+   "ai": true
+  },
+  "motoradar-2a7553ee": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798147431.988259,
+   "link": "https://www.startstop.sk/spravy/news/172601/na-slovensku-uz-kupite-novy-elektromobil-s-10-rocnou-zarukou-za-menej-ako-20-tisic-eur/",
+   "site": "startstop.sk",
+   "image": "images/motoradar-2a7553ee.jpg",
+   "kicker": "Elektromobily",
+   "headline": "Nový elektromobil pod 20 tisíc eur",
+   "sub": "Dongfeng BOX má v akcii aj 10 rokov záruky bez obmedzenia kilometrov",
+   "caption": "Hľadáš lacný elektromobil do mesta? Dongfeng BOX je teraz v akcii a základná verzia stojí menej ako 20 000 eur. Okrem nízkej ceny má aj 10 rokov záruky bez obmedzenia kilometrov. Chceš si ho vyskúšať?\n\nZdroj: startstop.sk\n\n#elektromobil #dongfeng #cena #auto #akcia #slovakia",
+   "check": [
+    "20000"
+   ],
+   "ai": true
+  },
+  "motoradar-431bb9b1": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798147434.7613673,
+   "link": "https://www.startstop.sk/spravy/doprava-nehody/172597/petrzalka-s-okamzitou-platnostou-vypla-parkovaci-system/",
+   "site": "startstop.sk",
+   "image": "images/motoradar-431bb9b1.jpg",
+   "kicker": "Parkovanie",
+   "headline": "Petržalka zrušila svoj parkovací systém",
+   "sub": "Po rozhodnutí súdu prestala fungovať aj aplikácia Urbi a registrácia nových vozidiel",
+   "caption": "Parkovanie v Petržalke sa mení. Po verdikte súdu museli zastaviť svoj bezplatný systém PPS aj registráciu nových aut. V niektorých častiach však stále platí celomestský systém PAAS. Budú mať vodiči problém s parkovaním?\n\nZdroj: startstop.sk\n\n#petrzalka #bratislava #parkovanie #doprava #auto #zakony",
+   "ai": true
   }
  },
  "seen": {
   "b218170a58781802": 1798110723.2293594,
   "e29bc727f2dafb59": 1798110725.386257,
-  "2d65a592ccecf02f": 1798110727.6385236
+  "2d65a592ccecf02f": 1798110727.6385236,
+  "491b94c1e154ba4f": 1798147431.988217,
+  "2a7553ee6e6a0e4f": 1798147434.7613428,
+  "431bb9b1960cf13f": 1798147436.8758824
  },
  "warned": {}
 }
