@@ -1,0 +1,53 @@
+{
+ "offset": 0,
+ "posts": {
+  "motoradar-b218170a": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798110720.5739682,
+   "link": "https://www.autoviny.sk/novinky/2820106/policajti-dostali-pokyny-sadzobnik",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-b218170a.jpg",
+   "kicker": "Pokuty",
+   "headline": "Švédsko zvýši dopravné pokuty",
+   "sub": "Od januára 2027 sa mení sadzobník v tomto among. Porovnali sme ho so Slovenskom.",
+   "caption": "Vo Švédsku od januára 2027 čakajú nové pokuty. Za jazdu na nevýhodné pneumatiky zaplatia vodiči aj viac ako 260 eur. Rozdiely oproti Slovensku sú v mnohých prípadoch obrovské. Myslíš si, že by to u nás pomohlo bezpečnosti?\n\nZdroj: autoviny.sk\n\n#pokuty #sviedenko #doprava #pravidla #auto",
+   "check": [
+    "260"
+   ],
+   "ai": true
+  },
+  "motoradar-e29bc727": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798110723.2293792,
+   "link": "https://www.autoviny.sk/novinky/2820164/nove-radary-pokryju-25-km-dialnice",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-e29bc727.jpg",
+   "kicker": "Radary",
+   "headline": "Nové radary na rakúckej diaľnici",
+   "sub": "Od leta 2027 bude na diaľnici A10 úsekové meranie rýchlosti. Kontroly budú aj v tuneloch.",
+   "caption": "Ak cestuješ cez Rakúsko, priprav sa na prísnejšie kontroly. Od leta 2027 na diaľnici A10 pribudnú radary, ktoré budú merať priemernú rýchlosť. Systém môže aj odfotiť tvár vodiča. Často jazdiš cez rakúske diaľnice?\n\nZdroj: autoviny.sk\n\n#rakusko #dialnica #radary #doprava #rychlost",
+   "ai": true
+  },
+  "motoradar-2d65a592": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798110725.386275,
+   "link": "https://www.autoviny.sk/novinky/2820113/problem-v-bratislave-parkovanie",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-2d65a592.jpg",
+   "kicker": "Parkovanie",
+   "headline": "Zdraženie parkovania v Bratislave",
+   "sub": "Od januára 2027 zaplatíš cez mobilné aplikácie viac. Súkromné firmy zavádzajú servisné poplatky.",
+   "caption": "Parkovanie v Bratislave cez aplikácie ParkDots alebo EasyPark bude od januára 2027 drahšie. Firmy si chcú zaplatiť za sprostredkovanie platby. Najviac to zasiahne krátkodobé parkovanie. Používaš v meste mobilné aplikácie na parkovanie?\n\nZdroj: autoviny.sk\n\n#bratislava #parkovanie #auto #mesto #poplatky",
+   "ai": true
+  }
+ },
+ "seen": {
+  "b218170a58781802": 1798110723.2293594,
+  "e29bc727f2dafb59": 1798110725.386257,
+  "2d65a592ccecf02f": 1798110727.6385236
+ },
+ "warned": {}
+}
