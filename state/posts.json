@@ -60,7 +60,9 @@
    "headline": "Zmeny v automobilkej na Slovensku",
    "sub": "Stellantis aj Audi uvažujú o presunutí výroby do zahraničia. Volvo zase rozbieha závod pri Košiciach",
    "caption": "Výroba áut na Slovensku sa môže výrazne zmeniť. Stellantis aj Audi uvažujú o presunutí výroby do zahraničia, zatiaľ čo Volvo rozbieha nový závod pri Košiciach. Budúcnosť trnavských a bratislavských liniek je teda neistá. Čo si o tom myslíš?\n\nZdroj: autoviny.sk\n\n#autovyna #slovensko #stellantis #audi #volvo #priemysel",
-   "ai": true
+   "ai": true,
+   "tg_text": "MotoRadar\n\nVýroba áut na Slovensku sa môže výrazne zmeniť. Stellantis aj Audi uvažujú o presunutí výroby do zahraničia, zatiaľ čo Volvo rozbieha nový závod pri Košiciach. Budúcnosť trnavských a bratislavských liniek je teda neistá. Čo si o tom myslíš?\n\nZdroj: autoviny.sk\n\n#autovyna #slovensko #stellantis #audi #volvo #priemysel\n\n🔎 https://www.autoviny.sk/novinky/2820222/stellantis-volkswagen-volvo-2027",
+   "tg_id": 5
   },
   "motoradar-2a7553ee": {
    "page": "motoradar",
@@ -76,7 +78,9 @@
    "check": [
     "20000"
    ],
-   "ai": true
+   "ai": true,
+   "tg_text": "MotoRadar\n\nHľadáš lacný elektromobil do mesta? Dongfeng BOX je teraz v akcii a základná verzia stojí menej ako 20 000 eur. Okrem nízkej ceny má aj 10 rokov záruky bez obmedzenia kilometrov. Chceš si ho vyskúšať?\n\nZdroj: startstop.sk\n\n#elektromobil #dongfeng #cena #auto #akcia #slovakia\n\n⚠️ Not in the article, check: 20000\n\n🔎 https://www.startstop.sk/spravy/news/172601/na-slovensku-uz-kupite-novy-elektromobil-s-10-rocnou-zarukou-za-menej-ako-20-tisic-eur/",
+   "tg_id": 6
   },
   "motoradar-431bb9b1": {
    "page": "motoradar",
@@ -89,7 +93,9 @@
    "headline": "Petržalka zrušila svoj parkovací systém",
    "sub": "Po rozhodnutí súdu prestala fungovať aj aplikácia Urbi a registrácia nových vozidiel",
    "caption": "Parkovanie v Petržalke sa mení. Po verdikte súdu museli zastaviť svoj bezplatný systém PPS aj registráciu nových aut. V niektorých častiach však stále platí celomestský systém PAAS. Budú mať vodiči problém s parkovaním?\n\nZdroj: startstop.sk\n\n#petrzalka #bratislava #parkovanie #doprava #auto #zakony",
-   "ai": true
+   "ai": true,
+   "tg_text": "MotoRadar\n\nParkovanie v Petržalke sa mení. Po verdikte súdu museli zastaviť svoj bezplatný systém PPS aj registráciu nových aut. V niektorých častiach však stále platí celomestský systém PAAS. Budú mať vodiči problém s parkovaním?\n\nZdroj: startstop.sk\n\n#petrzalka #bratislava #parkovanie #doprava #auto #zakony\n\n🔎 https://www.startstop.sk/spravy/doprava-nehody/172597/petrzalka-s-okamzitou-platnostou-vypla-parkovaci-system/",
+   "tg_id": 7
   }
  },
  "seen": {
