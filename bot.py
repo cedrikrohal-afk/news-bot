@@ -6,13 +6,14 @@ import requests
 
 ROOT = Path(__file__).resolve().parent
 os.chdir(ROOT)
-S = {k.upper(): v.strip() for k, v in json.loads(os.environ.get("SECRETS") or "{}").items() if isinstance(v, str)}
-GEMINI = os.environ.get("GEMINI_URL", "https://generativelanguage.googleapis.com")
-CF = os.environ.get("CF_URL", "https://api.cloudflare.com")
-TG = os.environ.get("TG_URL", "https://api.telegram.org")
-IG = os.environ.get("IG_URL", "https://graph.instagram.com")
+KEYS = ("CF_ACCOUNT", "CF_TOKEN", "GEMINI_KEY", "TG_TOKEN", "TG_CHAT", "STATE_KEY")
+S = {k: v.strip() for k, v in os.environ.items() if (k in KEYS or k.startswith("IG_")) and v.strip()}
+GEMINI = os.environ.get("TEST_GEMINI_URL", "https://generativelanguage.googleapis.com")
+CF = os.environ.get("TEST_CF_URL", "https://api.cloudflare.com")
+TG = os.environ.get("TEST_TG_URL", "https://api.telegram.org")
+IG = os.environ.get("TEST_IG_URL", "https://graph.instagram.com")
 IG_V = "v26.0"
-RAW = os.environ.get("RAW_URL", "https://raw.githubusercontent.com")
+RAW = os.environ.get("TEST_RAW_URL", "https://raw.githubusercontent.com")
 MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
 LISTEN = float(os.environ.get("LISTEN_MIN", "20"))
 UA = {"User-Agent": "Mozilla/5.0 (compatible; news-bot/1.0)"}

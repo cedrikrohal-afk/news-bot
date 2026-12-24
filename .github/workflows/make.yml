@@ -23,5 +23,12 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: python bot.py make
         env:
-          SECRETS: ${{ toJSON(secrets) }}
+          CF_ACCOUNT: ${{ secrets.CF_ACCOUNT }}
+          CF_TOKEN: ${{ secrets.CF_TOKEN }}
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+          # Instagram keys, one line per page (the setup file adds them)
+          IG_MOTORADAR: ${{ secrets.IG_MOTORADAR }}
           ONLY_PAGE: ${{ inputs.page }}
