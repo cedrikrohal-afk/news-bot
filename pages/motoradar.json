@@ -1,0 +1,18 @@
+{
+ "name": "MotoRadar",
+ "topic": "Car news for young drivers in Slovakia: new models, tuning, traffic rules, fines, prices, electric cars, interesting stories from the car world",
+ "feeds": [
+  "https://www.autoviny.sk/rss",
+  "https://www.startstop.sk/feed/",
+  "https://www.autoviny.sk/rss",
+  "https://www.startstop.sk/feed/",
+  "https://www.carscoops.com/feed/",
+  "https://www.autocar.co.uk/rss",
+  "https://www.electrive.com/feed/"
+ ],
+ "accent": "#d7263d",
+ "posts_per_run": 3,
+ "language": "Slovak",
+ "auto_publish": false,
+ "background": "ai"
+}
