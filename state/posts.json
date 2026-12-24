@@ -15,7 +15,9 @@
    "check": [
     "260"
    ],
-   "ai": true
+   "ai": true,
+   "tg_text": "MotoRadar\n\nVo Švédsku od januára 2027 čakajú nové pokuty. Za jazdu na nevýhodné pneumatiky zaplatia vodiči aj viac ako 260 eur. Rozdiely oproti Slovensku sú v mnohých prípadoch obrovské. Myslíš si, že by to u nás pomohlo bezpečnosti?\n\nZdroj: autoviny.sk\n\n#pokuty #sviedenko #doprava #pravidla #auto\n\n⚠️ Not in the article, check: 260\n\n🔎 https://www.autoviny.sk/novinky/2820106/policajti-dostali-pokyny-sadzobnik",
+   "tg_id": 2
   },
   "motoradar-e29bc727": {
    "page": "motoradar",
@@ -28,7 +30,9 @@
    "headline": "Nové radary na rakúckej diaľnici",
    "sub": "Od leta 2027 bude na diaľnici A10 úsekové meranie rýchlosti. Kontroly budú aj v tuneloch.",
    "caption": "Ak cestuješ cez Rakúsko, priprav sa na prísnejšie kontroly. Od leta 2027 na diaľnici A10 pribudnú radary, ktoré budú merať priemernú rýchlosť. Systém môže aj odfotiť tvár vodiča. Často jazdiš cez rakúske diaľnice?\n\nZdroj: autoviny.sk\n\n#rakusko #dialnica #radary #doprava #rychlost",
-   "ai": true
+   "ai": true,
+   "tg_text": "MotoRadar\n\nAk cestuješ cez Rakúsko, priprav sa na prísnejšie kontroly. Od leta 2027 na diaľnici A10 pribudnú radary, ktoré budú merať priemernú rýchlosť. Systém môže aj odfotiť tvár vodiča. Často jazdiš cez rakúske diaľnice?\n\nZdroj: autoviny.sk\n\n#rakusko #dialnica #radary #doprava #rychlost\n\n🔎 https://www.autoviny.sk/novinky/2820164/nove-radary-pokryju-25-km-dialnice",
+   "tg_id": 3
   },
   "motoradar-2d65a592": {
    "page": "motoradar",
@@ -41,7 +45,9 @@
    "headline": "Zdraženie parkovania v Bratislave",
    "sub": "Od januára 2027 zaplatíš cez mobilné aplikácie viac. Súkromné firmy zavádzajú servisné poplatky.",
    "caption": "Parkovanie v Bratislave cez aplikácie ParkDots alebo EasyPark bude od januára 2027 drahšie. Firmy si chcú zaplatiť za sprostredkovanie platby. Najviac to zasiahne krátkodobé parkovanie. Používaš v meste mobilné aplikácie na parkovanie?\n\nZdroj: autoviny.sk\n\n#bratislava #parkovanie #auto #mesto #poplatky",
-   "ai": true
+   "ai": true,
+   "tg_text": "MotoRadar\n\nParkovanie v Bratislave cez aplikácie ParkDots alebo EasyPark bude od januára 2027 drahšie. Firmy si chcú zaplatiť za sprostredkovanie platby. Najviac to zasiahne krátkodobé parkovanie. Používaš v meste mobilné aplikácie na parkovanie?\n\nZdroj: autoviny.sk\n\n#bratislava #parkovanie #auto #mesto #poplatky\n\n🔎 https://www.autoviny.sk/novinky/2820113/problem-v-bratislave-parkovanie",
+   "tg_id": 4
   }
  },
  "seen": {
