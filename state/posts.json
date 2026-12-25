@@ -1,5 +1,5 @@
 {
- "offset": 575538637,
+ "offset": 575538638,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -114,7 +114,7 @@
   },
   "motoradar-b5e6c887": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "failed",
    "made": 1798184931.4086246,
    "link": "https://www.autoviny.sk/novinky/2820167/nove-auto-120-koni-automat",
    "site": "autoviny.sk",
@@ -128,7 +128,8 @@
    ],
    "ai": true,
    "tg_text": "MotoRadar\n\nNa Slovensku už môžeš získať nový Renault Clio s motorom Eco‑G 120 za akčovú cenu 18 850 €, poháňaný LPG a šesťstupňovou dvojspojkovou automatickou prevodovkou. Pri 20 000 km ročnom najazde ušetríš až okolo 500 € oproti benzínu alebo nafte. Ideálny pre tých, ktorí najazdia veľa kilometrov. Jazdiš skôr na benzín alebo na plyn?\n\nZdroj: autoviny.sk\n\n#renault #clio #lpg #ekonomika #slovensko #auto\n\n⚠️ Not in the article, check: 20000\n\n🔎 https://www.autoviny.sk/novinky/2820167/nove-auto-120-koni-automat",
-   "tg_id": 9
+   "tg_id": 9,
+   "tries": 0
   },
   "motoradar-7acaa099": {
    "page": "motoradar",
