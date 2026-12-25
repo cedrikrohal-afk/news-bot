@@ -202,7 +202,7 @@
   },
   "motoradar-f88ad83c": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798192074.6826532,
    "link": "https://www.carscoops.com/2356113/nissan-students-build-silvia-from-370z-ariya/",
    "site": "carscoops.com",
@@ -218,7 +218,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nŠtudenti z Nissanovej technickej školy v Kjóte strávili šesť mesiacov spájaním dielov z 370Z a Ariya a vyrobili Silvia‑inšpirovaný coupé Arca. Auto má prednú masku a LED svetlá z Ariya, karosériu z 370Z a zadný kufor z Tiida Latio. Projekt bude predvedený na Tokyo Auto Salon 2027 v dňoch 15‑17. januára.\n\nČo si o tom myslíš, ty?\n\nZdroj: carscoops.com\n\n#moto #auto #nissan #silvia #japan\n\n🤔 The fact check didn't run, so read this one carefully.\n\n🔎 https://www.carscoops.com/2356113/nissan-students-build-silvia-from-370z-ariya/",
    "tg_id": 16,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798192250.2206306,
+   "buffer_id": "6b2e3c6f6a8dfd2bf7b77fa7"
   },
   "motoradar-a4a306fe": {
    "page": "motoradar",
