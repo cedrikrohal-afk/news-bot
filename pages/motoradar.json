@@ -1,6 +1,6 @@
 {
  "name": "MotoRadar",
- "topic": "Car news for young drivers in Slovakia: new models, tuning, traffic rules, fines, prices, electric cars, interesting stories from the car world",
+ "topic": "Car news for young drivers in Slovakia: new models, tuning, traffic rules, fines, prices, electric cars. Also fun facts, records, crazy builds and surprising stories from car history, at most one of these per run",
  "feeds": [
   "https://www.autoviny.sk/rss",
   "https://www.startstop.sk/feed/",
