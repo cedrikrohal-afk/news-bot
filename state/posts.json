@@ -1,5 +1,5 @@
 {
- "offset": 575538635,
+ "offset": 575538637,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -167,7 +167,7 @@
   },
   "motoradar-ab68d6a3": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "failed",
    "made": 1798189344.6736698,
    "link": "https://www.autoviny.sk/novinky/2820302/spatne-zrkadlo-zvisla-ciara-na-co",
    "site": "autoviny.sk",
@@ -178,7 +178,8 @@
    "caption": "Na bočnom spätnom zrkadle vidíš ten tenký zvislý pruh? Nie je to chyba, ale úmyselná značka, ktorá oddeľuje vnútornú časť s prirodzenejším obrazom od vonkajšej, kde sa zakrivenie mení a zachytáva širší priestor. Takýto asférický dizajn rozširuje zorné pole a pomáha znižovať mŕtvy uhol. Čo si o tom myslíš?\n\nZdroj: autoviny.sk\n\n#car #mirror #driving #safety #detail",
    "ai": true,
    "tg_text": "MotoRadar\n\nNa bočnom spätnom zrkadle vidíš ten tenký zvislý pruh? Nie je to chyba, ale úmyselná značka, ktorá oddeľuje vnútornú časť s prirodzenejším obrazom od vonkajšej, kde sa zakrivenie mení a zachytáva širší priestor. Takýto asférický dizajn rozširuje zorné pole a pomáha znižovať mŕtvy uhol. Čo si o tom myslíš?\n\nZdroj: autoviny.sk\n\n#car #mirror #driving #safety #detail\n\n🔎 https://www.autoviny.sk/novinky/2820302/spatne-zrkadlo-zvisla-ciara-na-co",
-   "tg_id": 12
+   "tg_id": 12,
+   "tries": 0
   },
   "motoradar-d0ff4d4a": {
    "page": "motoradar",
@@ -213,5 +214,6 @@
   "ab68d6a3321dae39": 1798189348.0303905,
   "d0ff4d4a75e6cdf2": 1798189350.0545259
  },
- "warned": {}
+ "warned": {},
+ "channels": {}
 }
