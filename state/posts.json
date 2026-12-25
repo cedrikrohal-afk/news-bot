@@ -96,6 +96,48 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nParkovanie v Petržalke sa mení. Po verdikte súdu museli zastaviť svoj bezplatný systém PPS aj registráciu nových aut. V niektorých častiach však stále platí celomestský systém PAAS. Budú mať vodiči problém s parkovaním?\n\nZdroj: startstop.sk\n\n#petrzalka #bratislava #parkovanie #doprava #auto #zakony\n\n🔎 https://www.startstop.sk/spravy/doprava-nehody/172597/petrzalka-s-okamzitou-platnostou-vypla-parkovaci-system/",
    "tg_id": 7
+  },
+  "motoradar-1ed302f7": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798184929.275767,
+   "link": "https://www.carscoops.com/2350399/hwa-mercedes-benz-amg-hammer/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-1ed302f7.jpg",
+   "kicker": "Tuning",
+   "headline": "Nový AMG Hammer od HWA bude mať 789 koní",
+   "sub": "Karoséria bude z uhlíkových vlákien a auto bude mať motor V8.",
+   "caption": "HWA pripravuje modernú verziu legendárneho AMG Hammer. Auto bude mať 789 koní, 1 750 kg, karbónovú karosériu a V8 s dvojitým turbodúchadlom. Výroba má začať až v roku 2029. Chcel by si takúto klasiku v novej podobe?\n\nZdroj: carscoops.com\n\n#tuning #amg #hwa #mercedes #retro #auto",
+   "ai": true
+  },
+  "motoradar-b5e6c887": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798184931.4086246,
+   "link": "https://www.autoviny.sk/novinky/2820167/nove-auto-120-koni-automat",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-b5e6c887.jpg",
+   "kicker": "Novinky",
+   "headline": "Renault Clio s LPG stojí od 18 850 eur",
+   "sub": "Nový motor má 120 koní a automatickú prevodovku.",
+   "caption": "Na Slovensku už môžeš získať nový Renault Clio s motorom Eco‑G 120 za akčovú cenu 18 850 €, poháňaný LPG a šesťstupňovou dvojspojkovou automatickou prevodovkou. Pri 20 000 km ročnom najazde ušetríš až okolo 500 € oproti benzínu alebo nafte. Ideálny pre tých, ktorí najazdia veľa kilometrov. Jazdiš skôr na benzín alebo na plyn?\n\nZdroj: autoviny.sk\n\n#renault #clio #lpg #ekonomika #slovensko #auto",
+   "check": [
+    "20000"
+   ],
+   "ai": true
+  },
+  "motoradar-7acaa099": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798184933.558225,
+   "link": "https://www.startstop.sk/spravy/news/172623/toto-je-najvyssia-zaznamenana-rychlost-auta-so-stromcekom-na-streche/",
+   "site": "startstop.sk",
+   "image": "images/motoradar-7acaa099.jpg",
+   "kicker": "Zaujímavosti",
+   "headline": "Mustang odvezie stromček rýchlosťou 309 km/h",
+   "sub": "V Texase sa konal test, kde auto vozilo vianočný stromček na streche.",
+   "caption": "Hennessey upravil Ford Mustang Shelby GT500 na 1 000 koní a v Texase s ním prekonal neoficiálny vianočný rekord – 309 km/h (asi 86 m za sekundu) s jedným vianočným stromčekom na streche. Je to poriadny sviatočný výkon. Veríš, že by sa ti stromček nezhodil?\n\nZdroj: startstop.sk\n\n#mustang #hennessey #rekord #amerika #vianoce #auto",
+   "ai": true
   }
  },
  "seen": {
@@ -104,7 +146,10 @@
   "2d65a592ccecf02f": 1798110727.6385236,
   "491b94c1e154ba4f": 1798147431.988217,
   "2a7553ee6e6a0e4f": 1798147434.7613428,
-  "431bb9b1960cf13f": 1798147436.8758824
+  "431bb9b1960cf13f": 1798147436.8758824,
+  "1ed302f7876d7251": 1798184931.4085994,
+  "b5e6c887094f7569": 1798184933.5582023,
+  "7acaa099c512729c": 1798184935.4654324
  },
  "warned": {}
 }
