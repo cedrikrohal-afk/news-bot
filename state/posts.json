@@ -144,6 +144,53 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nHennessey upravil Ford Mustang Shelby GT500 na 1 000 koní a v Texase s ním prekonal neoficiálny vianočný rekord – 309 km/h (asi 86 m za sekundu) s jedným vianočným stromčekom na streche. Je to poriadny sviatočný výkon. Veríš, že by sa ti stromček nezhodil?\n\nZdroj: startstop.sk\n\n#mustang #hennessey #rekord #amerika #vianoce #auto\n\n🔎 https://www.startstop.sk/spravy/news/172623/toto-je-najvyssia-zaznamenana-rychlost-auta-so-stromcekom-na-streche/",
    "tg_id": 10
+  },
+  "motoradar-269c8853": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798189341.1430666,
+   "link": "https://www.carscoops.com/2350398/hyundai-nexo-hydrogen-fuel-cell-vehicle-guinness-record/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-269c8853.jpg",
+   "kicker": "Vodíkové autá",
+   "headline": "Nexo prekonal rekord Toyoty",
+   "sub": "Hydrogenový Nexo v novembri 2023 prejazdil 1469 km bez doplnenia paliva",
+   "caption": "Hyundaiov Nexo v novembri 2023 v Japonsku prešiel 1469 km na jedno doplnenie vodíka – Guinnessov rekord. Do jazdy sa zapojili tri tímy: japonskí influenceri, japonský výskumný tím a tím Hyundai z Južnej Kórey, pričom tím Hyundai najazdil 913 míľ (≈1470 km). Cesta prebiehala v daždi, na strmých stúpaniach a v dopravných zápchach. Ako si myslíš, že sa im to podarilo?\n\nZdroj: carscoops.com\n\n#hydrogen #nexo #record #hyundai #electric",
+   "check": [
+    "1469",
+    "1470",
+    "2023"
+   ],
+   "ai": true
+  },
+  "motoradar-ab68d6a3": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798189344.6736698,
+   "link": "https://www.autoviny.sk/novinky/2820302/spatne-zrkadlo-zvisla-ciara-na-co",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-ab68d6a3.jpg",
+   "kicker": "Detaily áut",
+   "headline": "Zvislá čiara na spätnom zrkadle má význam",
+   "sub": "Zvislá čiara označuje prechod medzi dvoma optickými oblasťami spätného zrkadla",
+   "caption": "Na bočnom spätnom zrkadle vidíš ten tenký zvislý pruh? Nie je to chyba, ale úmyselná značka, ktorá oddeľuje vnútornú časť s prirodzenejším obrazom od vonkajšej, kde sa zakrivenie mení a zachytáva širší priestor. Takýto asférický dizajn rozširuje zorné pole a pomáha znižovať mŕtvy uhol. Čo si o tom myslíš?\n\nZdroj: autoviny.sk\n\n#car #mirror #driving #safety #detail",
+   "ai": true
+  },
+  "motoradar-d0ff4d4a": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798189348.030411,
+   "link": "https://www.thedrive.com/news/michael-schumachers-old-bugatti-eb110-is-sure-to-fetch-big-money-at-auction",
+   "site": "thedrive.com",
+   "image": "images/motoradar-d0ff4d4a.jpg",
+   "kicker": "Aukcia",
+   "headline": "Schumacherov Bugatti EB110 ide na aukciu",
+   "sub": "EB110 Super Sport bude v februári 2024 v Paríži dražba, očakáva sa vysoká cena",
+   "caption": "Bugatti EB110 Super Sport, ktorý vlastnil Michael Schumacher, má na štítku číslo 39020 a na tachometri menej ako 3 800 míľ. Vozidlo bolo v roku 2021 zaplavené, následne obnovené a bude predávané na aukcii RM Sotheby’s v Paríži v februári 2024. Fanúšikovia očakávajú, že dosiahne vysokú cenu. Akú sumu si predstavuješ?\n\nZdroj: thedrive.com\n\n#bugatti #schumacher #auction #car #classic",
+   "check": [
+    "2024"
+   ],
+   "ai": true
   }
  },
  "seen": {
@@ -155,7 +202,10 @@
   "431bb9b1960cf13f": 1798147436.8758824,
   "1ed302f7876d7251": 1798184931.4085994,
   "b5e6c887094f7569": 1798184933.5582023,
-  "7acaa099c512729c": 1798184935.4654324
+  "7acaa099c512729c": 1798184935.4654324,
+  "269c8853ce16c2de": 1798189344.6736457,
+  "ab68d6a3321dae39": 1798189348.0303905,
+  "d0ff4d4a75e6cdf2": 1798189350.0545259
  },
  "warned": {}
 }
