@@ -1,8 +1,5 @@
 name: Make posts
-on:
-  schedule:
-    - cron: "23 6 * * *"    # UTC. 7:23 in Slovakia in winter, 8:23 in summer
-    - cron: "23 16 * * *"   # UTC. 17:23 in winter, 18:23 in summer
+on:   # started by the Cloudflare timer, GitHub's own schedule runs hours late
   workflow_dispatch:
     inputs:
       page:
@@ -33,7 +30,8 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           STATE_KEY: ${{ secrets.STATE_KEY }}
+          BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
           # Instagram keys, one line per page (the setup file adds them)
           IG_MOTORADAR: ${{ secrets.IG_MOTORADAR }}
           ONLY_PAGE: ${{ inputs.page }}
-          AUTO: ${{ inputs.auto || github.event.schedule }}
+          AUTO: ${{ inputs.auto }}

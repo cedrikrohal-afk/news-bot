@@ -25,5 +25,6 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           STATE_KEY: ${{ secrets.STATE_KEY }}
+          BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
           # Instagram keys, one line per page (the setup file adds them)
           IG_MOTORADAR: ${{ secrets.IG_MOTORADAR }}
