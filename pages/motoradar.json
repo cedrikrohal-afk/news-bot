@@ -4,15 +4,18 @@
  "feeds": [
   "https://www.autoviny.sk/rss",
   "https://www.startstop.sk/feed/",
-  "https://www.autoviny.sk/rss",
-  "https://www.startstop.sk/feed/",
   "https://www.carscoops.com/feed/",
   "https://www.autocar.co.uk/rss",
-  "https://www.electrive.com/feed/"
+  "https://www.electrive.com/feed/",
+  "https://www.autozurnal.com/feed/",
+  "https://www.auto.cz/rss",
+  "https://www.thedrive.com/feed",
+  "https://insideevs.com/rss/articles/all/"
  ],
  "accent": "#d7263d",
  "posts_per_run": 3,
  "language": "Slovak",
  "auto_publish": false,
- "background": "ai"
+ "background": "ai",
+ "v": 2
 }
