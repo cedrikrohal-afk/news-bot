@@ -199,6 +199,60 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nBugatti EB110 Super Sport, ktorý vlastnil Michael Schumacher, má na štítku číslo 39020 a na tachometri menej ako 3 800 míľ. Vozidlo bolo v roku 2021 zaplavené, následne obnovené a bude predávané na aukcii RM Sotheby’s v Paríži v februári 2024. Fanúšikovia očakávajú, že dosiahne vysokú cenu. Akú sumu si predstavuješ?\n\nZdroj: thedrive.com\n\n#bugatti #schumacher #auction #car #classic\n\n⚠️ Not in the article, check: 2024\n\n🔎 https://www.thedrive.com/news/michael-schumachers-old-bugatti-eb110-is-sure-to-fetch-big-money-at-auction",
    "tg_id": 13
+  },
+  "motoradar-f88ad83c": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798192074.6826532,
+   "link": "https://www.carscoops.com/2356113/nissan-students-build-silvia-from-370z-ariya/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-f88ad83c.jpg",
+   "kicker": "Študenti Nissanu",
+   "headline": "Arca – Silvia‑inšpirovaný študentský projekt",
+   "sub": "Študenti z Kyoto kampusu spojili 370Z a Ariya a vytvorili Arca, ktorá bude prezentovaná na Tokyo Auto Salon 2027 (15‑17.1.).",
+   "text": "Študenti z Nissanovej technickej školy v Kjóte strávili šesť mesiacov spájaním dielov z 370Z a Ariya a vyrobili Silvia‑inšpirovaný coupé Arca. Auto má prednú masku a LED svetlá z Ariya, karosériu z 370Z a zadný kufor z Tiida Latio. Projekt bude predvedený na Tokyo Auto Salon 2027 v dňoch 15‑17. januára.",
+   "ask": "Čo si o tom myslíš, ty?",
+   "image2": "images/motoradar-f88ad83c-2.jpg",
+   "caption": "Čo si o tom myslíš, ty?\n\nZdroj: carscoops.com\n\n#moto #auto #nissan #silvia #japan",
+   "doubt": "The fact check didn't run, so read this one carefully.",
+   "ai": false
+  },
+  "motoradar-a4a306fe": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798192075.0381503,
+   "link": "https://www.auto.cz/nejsledovanejsi-videa-roku-2026-martin-vaculik-vladne-vsem-163549",
+   "site": "auto.cz",
+   "image": "images/motoradar-a4a306fe.jpg",
+   "kicker": "Populárne",
+   "headline": "Martin Vaculík má najviac zhliadnutí v 2026",
+   "sub": "Jeho videá na Auto.cz získali najvyšší počet zhliadnutí v roku 2026",
+   "text": "V roku 2026 Martin Vaculík opäť dominoval na Auto.cz – jeho videá získali najviac zhliadnutí a takmer celý rebríček. Najviac sledované bolo jeho jazdenie so Škodou Fabia, v top‑10 sa objavili aj ďalšie videá, napríklad s autami z pekla Františka Pisaroviča.",
+   "ask": "Aké je tvoje obľúbené video od neho, ty?",
+   "image2": "images/motoradar-a4a306fe-2.jpg",
+   "caption": "Aké je tvoje obľúbené video od neho, ty?\n\nZdroj: auto.cz\n\n#auto #video #martinvaculik #skoda #fabia",
+   "check": [
+    "10"
+   ],
+   "doubt": "The fact check didn't run, so read this one carefully.",
+   "ai": false
+  },
+  "motoradar-008d13cd": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798192075.34713,
+   "link": "https://www.autozurnal.com/volkswagen-id-tiguan-vo-vyrobe",
+   "site": "autozurnal.com",
+   "image": "images/motoradar-008d13cd.jpg",
+   "kicker": "Elektromobily",
+   "headline": "Volkswagen ID Tiguan už vo výrobe",
+   "sub": "Prvé kusy opustili linku v Emdene, dojazd až 600 km",
+   "text": "Volkswagen už spustil sériovú výrobu nového elektrického SUV ID Tiguan v závode v Emdene. Prvé vozidlo opustilo linku pri príležitosti prezentácie. Model je dostupný v troch verziách; len najvyššia 4MOTION verzia má pohon všetkých kolies. Výkon dosahuje až 220 kW (299 kW) a dojazd podľa WLTP je až 600 km. Základná verzia má 58 kWh LFP batériu a pohon zadných kolies, vyššie verzie používajú 77 kWh NMC batériu. Nabíjanie 10‑80 % trvá 26 minút (58 kWh) alebo 29 minút (77 kWh). Prvé autá dorazia k zákazníkom začiatkom budúceho roka.",
+   "ask": "Čo si o novom ID Tiguan myslíš, ty?",
+   "image2": "images/motoradar-008d13cd-2.jpg",
+   "caption": "Čo si o novom ID Tiguan myslíš, ty?\n\nZdroj: autozurnal.com\n\n#auto #volkswagen #idtiguan #elektromobil #suv",
+   "doubt": "The fact check didn't run, so read this one carefully.",
+   "ai": false
   }
  },
  "seen": {
@@ -213,7 +267,10 @@
   "7acaa099c512729c": 1798184935.4654324,
   "269c8853ce16c2de": 1798189344.6736457,
   "ab68d6a3321dae39": 1798189348.0303905,
-  "d0ff4d4a75e6cdf2": 1798189350.0545259
+  "d0ff4d4a75e6cdf2": 1798189350.0545259,
+  "f88ad83c93843a16": 1798192075.037999,
+  "a4a306fe312e6d95": 1798192075.3468373,
+  "008d13cd73a772d3": 1798192075.562109
  },
  "warned": {},
  "channels": {}
