@@ -15,7 +15,9 @@ IG = os.environ.get("TEST_IG_URL", "https://graph.instagram.com")
 IG_V = "v26.0"
 BUFFER = os.environ.get("TEST_BUFFER_URL", "https://api.buffer.com")
 RAW = os.environ.get("TEST_RAW_URL", "https://raw.githubusercontent.com")
-MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+CLAUDE = os.environ.get("TEST_CLAUDE_URL", "https://api.anthropic.com")
+MISTRAL = os.environ.get("TEST_MISTRAL_URL", "https://api.mistral.ai")
 LISTEN = float(os.environ.get("LISTEN_MIN", "20"))
 UA = {"User-Agent": "Mozilla/5.0 (compatible; news-bot/1.0)"}
 STATE, TOKENS = Path("state/posts.json"), Path("state/tokens.enc")
@@ -100,34 +102,78 @@ def warn(st, key, text):
         say("⚠️ " + text)
 
 
-# ---------- gemini ----------
-def gemini(prompt, schema):
-    err = None
-    for model in MODELS:
-        for attempt in range(2):
+# ---------- the AI that writes and checks ----------
+USD = [0.0]   # what Claude cost in this run
+
+
+def brain():
+    """Which AI the key belongs to. The secret is called GEMINI_KEY for historical reasons, any of the three fits."""
+    k = S.get("GEMINI_KEY") or ""
+    return "Claude" if k.startswith("sk-ant") else "Gemini" if k.startswith(("AIza", "AQ.")) else "Mistral" if k else ""
+
+
+def smart(prompt, schema, picture=None):
+    who, key, err = brain(), S["GEMINI_KEY"], None
+    low = lambda t: {"type": t["type"].lower(), **({"items": low(t["items"])} if "items" in t else {}),
+                     **({"properties": {k: low(v) for k, v in t["properties"].items()}, "required": t["required"], "additionalProperties": False} if "properties" in t else {})}
+    shape = {"type": "object", "properties": {"items": low(schema)}, "required": ["items"], "additionalProperties": False}
+    ask = prompt + "\n\nAnswer with only JSON, an object with one key \"items\" that holds the list. Every item has exactly these keys: " + ", ".join(schema["items"]["properties"])
+    strict = True
+    for model in {"Claude": ["claude-haiku-5-5"], "Gemini": MODELS, "Mistral": ["mistral-large-latest", "mistral-medium-latest", "mistral-small-latest"]}[who]:
+        for attempt in range(4):
+            t0 = NOW()
             try:
-                r = requests.post(f"{GEMINI}/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": S["GEMINI_KEY"]}, timeout=180,
-                    json={"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                          "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema}})
+                if who == "Claude":
+                    say_it = [{"type": "text", "text": ask}]
+                    if picture:
+                        say_it.insert(0, {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": picture}})
+                    r = requests.post(f"{CLAUDE}/v1/messages", headers={"x-api-key": key, "anthropic-version": "2023-06-01"}, timeout=300,
+                        json={"model": model, "max_tokens": 16000, "messages": [{"role": "user", "content": say_it}],
+                              **({"output_config": {"format": {"type": "json_schema", "schema": shape}}} if strict else {})})
+                elif who == "Gemini":
+                    parts = [{"text": prompt}] + ([{"inlineData": {"mimeType": "image/jpeg", "data": picture}}] if picture else [])
+                    r = requests.post(f"{GEMINI}/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, timeout=300,
+                        json={"contents": [{"role": "user", "parts": parts}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema}})
+                else:
+                    say_it = [{"type": "text", "text": ask}] + ([{"type": "image_url", "image_url": "data:image/jpeg;base64," + picture}] if picture else [])
+                    r = requests.post(f"{MISTRAL}/v1/chat/completions", headers={"Authorization": "Bearer " + key}, timeout=300,
+                        json={"model": model, "max_tokens": 12000, "temperature": 0.3, "messages": [{"role": "user", "content": say_it}],
+                              **({"response_format": {"type": "json_schema", "json_schema": {"name": "answer", "strict": True, "schema": shape}}} if strict else {})})
             except requests.RequestException as e:
-                err = type(e).__name__; continue
+                err = type(e).__name__; log(who, model, err); continue
+            log(who, model, r.status_code, f"{NOW() - t0:.0f}s")
             if r.ok:
                 try:
-                    parts = r.json()["candidates"][0]["content"]["parts"]
-                    return json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
-                except (KeyError, IndexError, ValueError):
-                    err = "unreadable answer"; continue
-            err = f"{r.status_code} {r.text[:200]}"
-            if r.status_code in (400, 401, 403) and "API key" in r.text:
-                raise RuntimeError("Gemini key does not work. Make a new one and run the setup file again.")
-            if r.status_code in (404, 429):
+                    j = r.json()
+                    if who == "Claude":
+                        u = j.get("usage") or {}; USD[0] += (u.get("input_tokens", 0) * .1 + u.get("output_tokens", 0) * .5) / 1e6
+                        text = "".join(b.get("text", "") for b in j["content"] if b["type"] == "text")
+                    elif who == "Gemini":
+                        text = "".join(x.get("text", "") for x in j["candidates"][0]["content"]["parts"] if not x.get("thought"))
+                    else:
+                        text = j["choices"][0]["message"]["content"]
+                        if isinstance(text, list):
+                            text = "".join(b.get("text", "") for b in text if b.get("type") == "text")
+                    return parse(text, schema)
+                except (KeyError, IndexError, ValueError, TypeError, AttributeError):
+                    err = "unreadable answer"; log(who, model, err)
+                    if attempt:
+                        break
+                    continue
+            err = f"{r.status_code} {r.text[:200]}"; log(who, model, err)
+            if r.status_code in (401, 403) or (r.status_code == 400 and "API key" in r.text):
+                raise RuntimeError(f"The {who} key does not work. Make a new one and run the setup file again.")
+            if "credit balance" in r.text:
+                raise RuntimeError("Your Claude credit is used up. Top it up at platform.claude.com.")
+            if r.status_code == 400 and strict:
+                strict = False; continue   # this model doesn't take the strict format
+            if r.status_code in (400, 404) or (r.status_code == 429 and attempt > 1):
                 break
-            time.sleep(8)
-        log("gemini", model, err)
-    raise RuntimeError(f"Gemini failed: {err}")
+            time.sleep(float(os.environ.get("POLL", 10)) * (attempt + 1))
+    raise RuntimeError(f"{who} failed: {err}")
 
 
-CF_MODELS = ["@cf/google/gemma-4-26b-a4b-it", "@cf/mistralai/mistral-small-3.1-24b-instruct", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"]
+CF_MODELS = ["@cf/mistralai/mistral-small-3.1-24b-instruct", "@cf/google/gemma-4-26b-a4b-it", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"]
 
 
 def parse(text, schema):
@@ -213,17 +259,9 @@ def cloudflare(prompt, schema, models=CF_MODELS, picture=None):
     raise RuntimeError(f"Cloudflare AI failed: {err}")
 
 
-def ai(prompt, schema, models=CF_MODELS):
-    """Gemini when there is a key, otherwise (or when it fails) Cloudflare."""
-    cf = S.get("CF_ACCOUNT") and S.get("CF_TOKEN")
-    if S.get("GEMINI_KEY"):
-        try:
-            return gemini(prompt, schema)
-        except RuntimeError as e:
-            if not cf:
-                raise
-            log(e, "- using Cloudflare instead")
-    return cloudflare(prompt, schema, models)
+def ai(prompt, schema, models=CF_MODELS, picture=None):
+    """The AI with a key does all text. Then Cloudflare only draws, so its free limit lasts."""
+    return smart(prompt, schema, picture) if brain() else cloudflare(prompt, schema, models, picture)
 
 
 def arr(props):
@@ -595,7 +633,7 @@ def draw(page, prompt):
 def judge(post, im):
     """Another AI looks at the finished picture. Returns (does it fit, a better scene)."""
     small = im.copy(); small.thumbnail((640, 640)); f = io.BytesIO(); small.save(f, "JPEG", quality=85)
-    got = cloudflare(f"""You are the picture editor of an Instagram news page. Look at the attached illustration for this post:
+    got = ai(f"""You are the picture editor of an Instagram news page. Look at the attached illustration for this post:
 Headline: {post['headline']}
 {post['sub']}
 {post.get('text', '')}
@@ -870,8 +908,8 @@ def make():
     for page in pages():
         if (only and page["slug"] != only) or page.get("paused"):
             continue
-        today = used_today(st); left = DAILY - today["used"]; SPENT[0] = 0
-        if left < 1200 and not S.get("GEMINI_KEY"):   # not enough for even one checked post
+        today = used_today(st); left = DAILY - today["used"]; SPENT[0] = USD[0] = 0
+        if left < (300 if brain() else 1200):   # not enough for even one picture or checked post
             no_ai(st); break
         # before the afternoon run, keep half of what is left for it
         ENOUGH[0] = min(3500, left / 2 if time.gmtime(NOW()).tm_hour < 14 else left - 700)
@@ -890,7 +928,7 @@ def make():
                 log("draft", pid, e)
         save(st)
         if new:
-            say(f"🔋 Free AI today: about {today['used']:,} of {DAILY:,} used.")
+            say(f"🔋 Free Cloudflare AI today: about {today['used']:,} of {DAILY:,} used." + (f"\n💶 {brain()} this run: about ${USD[0]:.3f}" if brain() == "Claude" else f"\n✍️ Written and checked by {brain()}." if brain() else ""))
     end = NOW() + (LISTEN * 60 if any_new else 0)
     check(st)
     while NOW() < end and any(p["status"] == "draft" and p["made"] > NOW() - 7200 for p in st["posts"].values()):
