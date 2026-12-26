@@ -1,5 +1,5 @@
 {
- "offset": 575538642,
+ "offset": 575538643,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -284,7 +284,7 @@
   },
   "motoradar-6662ef77": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798302989.9169476,
    "link": "https://www.carscoops.com/2351448/zero-star-ancap-crash-test-ratings/",
    "site": "carscoops.com",
@@ -299,7 +299,8 @@
    "ai": false,
    "doubt": "Test without a drawing, because today's picture limit is used up.",
    "tg_text": "MotoRadar\n\nNajnovšie bezpečnostné testy v Austrálii dopadli pre tri ázijské modely katastrofálne. Čínske autá GAC Emzoom a Foton Tunland V9 spolu s juhokórejským KGM Musso EV nezískali ani jednu hviezdičku. Problémom boli zlyhávajúce asistenčné systémy aj slabá ochrana posádky pri náraze. Pri Fotone sa dokonca roztrhol airbag vodiča.\n\nZáleží ti pri výbere auta na bezpečnostných testoch?\n\nZdroj: carscoops.com\n\n#crashtest #ancap #bezpecnost #auta #novinky\n\n🤔 Test without a drawing, because today's picture limit is used up.\n\n🔎 https://www.carscoops.com/2351448/zero-star-ancap-crash-test-ratings/",
-   "tg_id": 28
+   "tg_id": 28,
+   "tries": 0
   },
   "motoradar-3d36f822": {
    "page": "motoradar",
