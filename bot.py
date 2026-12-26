@@ -103,6 +103,7 @@ def warn(st, key, text):
 
 
 # ---------- the AI that writes and checks ----------
+PLAIN = [False]   # a run started by hand may go on without drawings when the picture limit is used up
 USD = [0.0]   # what Claude cost in this run
 
 
@@ -657,6 +658,8 @@ def background(page, post, prompt, seed):
     """Returns the picture, whether AI made it, and a remark for the person. None only if the drawing AI is down."""
     if page.get("background", "ai") != "ai" or not (S.get("CF_ACCOUNT") and S.get("CF_TOKEN")):
         return pattern(page, seed), False, ""
+    if PLAIN[0]:
+        return pattern(page, seed), False, "Test without a drawing, because today's picture limit is used up."
     general = f"One simple symbolic object and place that stand for this subject: {page['topic'][:160]}. Calm scene, no people"
     fallen = 0
     for attempt in range(8):
@@ -909,10 +912,13 @@ def make():
         if (only and page["slug"] != only) or page.get("paused"):
             continue
         today = used_today(st); left = DAILY - today["used"]; SPENT[0] = USD[0] = 0
-        if left < (300 if brain() else 1200):   # not enough for even one picture or checked post
+        PLAIN[0] = bool(brain()) and left < 300 and not os.environ.get("AUTO")
+        if not PLAIN[0] and left < (300 if brain() else 1200):   # not enough for even one picture or checked post
             no_ai(st); break
         # before the afternoon run, keep half of what is left for it
         ENOUGH[0] = min(3500, left / 2 if time.gmtime(NOW()).tm_hour < 14 else left - 700)
+        if brain():
+            ENOUGH[0] = 10 ** 9   # the text doesn't use Cloudflare, and pictures are few
         try:
             new = make_page(page, st)
         except Quota:
