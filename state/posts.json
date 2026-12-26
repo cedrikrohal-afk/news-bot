@@ -265,7 +265,7 @@
   },
   "motoradar-487f7847": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798302989.8021622,
    "link": "https://www.autoviny.sk/novinky/2820429/rocna-dialnicna-znamka-za-235-eur",
    "site": "autoviny.sk",
@@ -281,7 +281,9 @@
    "doubt": "Test without a drawing, because today's picture limit is used up.",
    "tg_text": "MotoRadar\n\nV Slovinsku platia diaľničné známky na rok 2027 za doterajšie ceny. Ak výška auta nad prednou nápravou presiahne 130 centimetrov, ročný poplatok sa vyšplhá na 235 eur. Pri bežných autách zaplatíš polovicu. Výnimku majú obytné autá do 3,5 tony. Za použitie nesprávnej kategórie známky hrozí pokuta 300 eur.\n\nKúpiš si radšej správnu známku alebo to riskneš?\n\nZdroj: autoviny.sk\n\n#slovinsko #dialnica #poplatky #doprava #dovolenka\n\n🤔 Test without a drawing, because today's picture limit is used up.\n\n🔎 https://www.autoviny.sk/novinky/2820429/rocna-dialnicna-znamka-za-235-eur",
    "tg_id": 27,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798303898.333048,
+   "buffer_id": "6b2ff08f9150bd720ac44910"
   },
   "motoradar-6662ef77": {
    "page": "motoradar",
