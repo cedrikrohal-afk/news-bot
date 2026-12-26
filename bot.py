@@ -104,6 +104,8 @@ def warn(st, key, text):
 
 # ---------- the AI that writes and checks ----------
 PLAIN = [False]   # a run started by hand may go on without drawings when the picture limit is used up
+WITH = [""]   # the model that answered last
+BLOCKED = set()   # models the key's plan doesn't include
 USD = [0.0]   # what Claude cost in this run
 
 
@@ -120,7 +122,9 @@ def smart(prompt, schema, picture=None):
     shape = {"type": "object", "properties": {"items": low(schema)}, "required": ["items"], "additionalProperties": False}
     ask = prompt + "\n\nAnswer with only JSON, an object with one key \"items\" that holds the list. Every item has exactly these keys: " + ", ".join(schema["items"]["properties"])
     strict = True
-    for model in {"Claude": ["claude-haiku-5-5"], "Gemini": MODELS, "Mistral": ["mistral-large-latest", "mistral-medium-latest", "mistral-small-latest"]}[who]:
+    for model in {"Claude": ["claude-haiku-5-5"], "Gemini": MODELS, "Mistral": ["mistral-large-latest", "mistral-medium-latest", "mistral-small-latest", "ministral-14b-latest", "ministral-8b-latest"]}[who]:
+        if model in BLOCKED:
+            continue
         for attempt in range(4):
             t0 = NOW()
             try:
@@ -155,13 +159,16 @@ def smart(prompt, schema, picture=None):
                         text = j["choices"][0]["message"]["content"]
                         if isinstance(text, list):
                             text = "".join(b.get("text", "") for b in text if b.get("type") == "text")
-                    return parse(text, schema)
+                    out = parse(text, schema); WITH[0] = f" ({model})"
+                    return out
                 except (KeyError, IndexError, ValueError, TypeError, AttributeError):
                     err = "unreadable answer"; log(who, model, err)
                     if attempt:
                         break
                     continue
             err = f"{r.status_code} {r.text[:200]}"; log(who, model, err)
+            if r.status_code in (402, 403, 404) and re.search(r"tier|subscription|not available|not found|does not exist", r.text, re.I) or r.status_code == 404:
+                BLOCKED.add(model); break   # the key is fine, this plan just doesn't include the model
             if r.status_code in (401, 403) or (r.status_code == 400 and "API key" in r.text):
                 raise RuntimeError(f"The {who} key does not work. Make a new one and run the setup file again.")
             if "credit balance" in r.text:
@@ -171,7 +178,7 @@ def smart(prompt, schema, picture=None):
             if r.status_code in (400, 404) or (r.status_code == 429 and attempt > 1):
                 break
             time.sleep(float(os.environ.get("POLL", 10)) * (attempt + 1))
-    raise RuntimeError(f"{who} failed: {err}")
+    raise RuntimeError(f"{who} failed: {err or 'none of its models is included in your plan'}")
 
 
 CF_MODELS = ["@cf/mistralai/mistral-small-3.1-24b-instruct", "@cf/google/gemma-4-26b-a4b-it", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"]
@@ -934,7 +941,7 @@ def make():
                 log("draft", pid, e)
         save(st)
         if new:
-            say(f"🔋 Free Cloudflare AI today: about {today['used']:,} of {DAILY:,} used." + (f"\n💶 {brain()} this run: about ${USD[0]:.3f}" if brain() == "Claude" else f"\n✍️ Written and checked by {brain()}." if brain() else ""))
+            say(f"🔋 Free Cloudflare AI today: about {today['used']:,} of {DAILY:,} used." + (f"\n💶 {brain()} this run: about ${USD[0]:.3f}" if brain() == "Claude" else f"\n✍️ Written and checked by {brain()}{WITH[0]}." if brain() else ""))
     end = NOW() + (LISTEN * 60 if any_new else 0)
     check(st)
     while NOW() < end and any(p["status"] == "draft" and p["made"] > NOW() - 7200 for p in st["posts"].values()):
