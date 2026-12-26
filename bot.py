@@ -21,6 +21,7 @@ MODELS = {"write": ["gemini-4-hydrogen", "gemini-3.6-flash", "gemini-3.8-flash",
           "check": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-4-hydrogen", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
           "light": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash", "gemini-3.8-flash", "gemini-4-hydrogen"]}
 LAST = {}   # when each model was last asked
+BUSY = {}   # when each model last said it is overloaded
 CLAUDE = os.environ.get("TEST_CLAUDE_URL", "https://api.anthropic.com")
 MISTRAL = os.environ.get("TEST_MISTRAL_URL", "https://api.mistral.ai")
 LISTEN = float(os.environ.get("LISTEN_MIN", "20"))
@@ -127,11 +128,16 @@ def smart(prompt, schema, picture=None, role="write"):
     shape = {"type": "object", "properties": {"items": low(schema)}, "required": ["items"], "additionalProperties": False}
     ask = prompt + "\n\nAnswer with only JSON, an object with one key \"items\" that holds the list. Every item has exactly these keys: " + ", ".join(schema["items"]["properties"])
     pace = float(os.environ.get("POLL", 10)) / 10   # 0 in tests
-    for model in {"Claude": ["claude-haiku-5-5"], "Gemini": MODELS[role], "Mistral": ["mistral-large-latest", "mistral-medium-latest", "mistral-small-latest", "ministral-14b-latest", "ministral-8b-latest"]}[who]:
+    models = {"Claude": ["claude-haiku-5-5"], "Gemini": MODELS[role], "Mistral": ["mistral-large-latest", "mistral-medium-latest", "mistral-small-latest", "ministral-14b-latest", "ministral-8b-latest"]}[who]
+    models = sorted(models, key=lambda m: BUSY.get(m, 0) > NOW() - 900)   # overloaded a moment ago: ask the others first
+    for turn, model in enumerate(models * 2):
+        if turn == len(models):
+            time.sleep(60 * pace)   # everybody was busy, one more round
         if model in BLOCKED:
             continue
         strict = True
-        for attempt in range(4):
+        fails = 0
+        for attempt in range(6):
             if who == "Gemini":   # at most 5 requests a minute per model
                 time.sleep(max(0, LAST.get(model, 0) + 13 - NOW()) * pace); LAST[model] = NOW()
             t0 = NOW()
@@ -140,20 +146,23 @@ def smart(prompt, schema, picture=None, role="write"):
                     say_it = [{"type": "text", "text": ask}]
                     if picture:
                         say_it.insert(0, {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": picture}})
-                    r = requests.post(f"{CLAUDE}/v1/messages", headers={"x-api-key": key, "anthropic-version": "2023-06-01"}, timeout=300,
+                    r = requests.post(f"{CLAUDE}/v1/messages", headers={"x-api-key": key, "anthropic-version": "2023-06-01"}, timeout=120,
                         json={"model": model, "max_tokens": 16000, "messages": [{"role": "user", "content": say_it}],
                               **({"output_config": {"format": {"type": "json_schema", "schema": shape}}} if strict else {})})
                 elif who == "Gemini":
                     parts = [{"text": prompt if strict else ask}] + ([{"inlineData": {"mimeType": "image/jpeg", "data": picture}}] if picture else [])
-                    r = requests.post(f"{GEMINI}/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, timeout=300,
-                        json={"contents": [{"role": "user", "parts": parts}], "generationConfig": {"responseMimeType": "application/json", **({"responseSchema": schema} if strict else {})}})
+                    r = requests.post(f"{GEMINI}/v1beta/models/{model}:generateContent", headers={"x-goog-api-key": key}, timeout=120,
+                        json={"contents": [{"role": "user", "parts": parts}], "generationConfig": {"responseMimeType": "application/json", **({"responseSchema": schema, "thinkingConfig": {"thinkingLevel": "low"}} if strict else {})}})
                 else:
                     say_it = [{"type": "text", "text": ask}] + ([{"type": "image_url", "image_url": "data:image/jpeg;base64," + picture}] if picture else [])
-                    r = requests.post(f"{MISTRAL}/v1/chat/completions", headers={"Authorization": "Bearer " + key}, timeout=300,
+                    r = requests.post(f"{MISTRAL}/v1/chat/completions", headers={"Authorization": "Bearer " + key}, timeout=120,
                         json={"model": model, "max_tokens": 12000, "temperature": 0.3, "messages": [{"role": "user", "content": say_it}],
                               **({"response_format": {"type": "json_schema", "json_schema": {"name": "answer", "strict": True, "schema": shape}}} if strict else {})})
             except requests.RequestException as e:
-                err = type(e).__name__; log(who, model, err); continue
+                err = "the AI is overloaded, try again later"; log(who, model, type(e).__name__); fails += 1
+                if fails > 1 or isinstance(e, requests.Timeout):
+                    BUSY[model] = NOW(); break
+                continue
             log(who, model, r.status_code, f"{NOW() - t0:.0f}s")
             if r.ok:
                 try:
@@ -189,7 +198,12 @@ def smart(prompt, schema, picture=None, role="write"):
                 strict = False; continue   # this model doesn't take the strict format
             if r.status_code == 400:
                 break
-            time.sleep(float(os.environ.get("POLL", 10)) * (attempt + 1))
+            fails += 1
+            if r.status_code >= 500:
+                err = "the AI is overloaded, try again later"
+            if fails > 1:
+                BUSY[model] = NOW(); break
+            time.sleep(10 * pace)
     raise RuntimeError(f"{who} failed: {err or "today's free requests are used up"}")
 
 
@@ -312,6 +326,8 @@ def collect(page, st):
             if not t or not link.startswith("http") or link in links:
                 continue
             age = (NOW() - calendar.timegm(t)) / 3600
+            if re.search(r"/(?:testy?|recenzi\w*|reviews?|first-drives?|opinions?|nazory?|sponzor\w*|sponsored|komercn\w*|pr-clan\w*|kvizy?|quiz\w*)/", link):
+                continue   # tests, opinions and ads are not news
             if age > page.get("max_age_hours", 36) or hashlib.sha1(link.encode()).hexdigest()[:16] in st["seen"]:
                 continue
             links.add(link)
