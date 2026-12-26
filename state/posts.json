@@ -262,6 +262,57 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nVolkswagen už spustil sériovú výrobu nového elektrického SUV ID Tiguan v závode v Emdene. Prvé vozidlo opustilo linku pri príležitosti prezentácie. Model je dostupný v troch verziách; len najvyššia 4MOTION verzia má pohon všetkých kolies. Výkon dosahuje až 220 kW (299 kW) a dojazd podľa WLTP je až 600 km. Základná verzia má 58 kWh LFP batériu a pohon zadných kolies, vyššie verzie používajú 77 kWh NMC batériu. Nabíjanie 10‑80 % trvá 26 minút (58 kWh) alebo 29 minút (77 kWh). Prvé autá dorazia k zákazníkom začiatkom budúceho roka.\n\nČo si o novom ID Tiguan myslíš, ty?\n\nZdroj: autozurnal.com\n\n#auto #volkswagen #idtiguan #elektromobil #suv\n\n🤔 The fact check didn't run, so read this one carefully.\n\n🔎 https://www.autozurnal.com/volkswagen-id-tiguan-vo-vyrobe",
    "tg_id": 18
+  },
+  "motoradar-487f7847": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798302989.8021622,
+   "link": "https://www.autoviny.sk/novinky/2820429/rocna-dialnicna-znamka-za-235-eur",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-487f7847.jpg",
+   "kicker": "DOPRAVA",
+   "headline": "Vyššie autá platia v Slovinsku viac",
+   "sub": "Ak výška auta nad prednou nápravou presiahne 130 cm, diaľničná známka stojí dvojnásobok.",
+   "text": "V Slovinsku platia diaľničné známky na rok 2027 za doterajšie ceny. Ak výška auta nad prednou nápravou presiahne 130 centimetrov, ročný poplatok sa vyšplhá na 235 eur. Pri bežných autách zaplatíš polovicu. Výnimku majú obytné autá do 3,5 tony. Za použitie nesprávnej kategórie známky hrozí pokuta 300 eur.",
+   "ask": "Kúpiš si radšej správnu známku alebo to riskneš?",
+   "image2": "images/motoradar-487f7847-2.jpg",
+   "caption": "Kúpiš si radšej správnu známku alebo to riskneš?\n\nZdroj: autoviny.sk\n\n#slovinsko #dialnica #poplatky #doprava #dovolenka",
+   "ai": false,
+   "doubt": "Test without a drawing, because today's picture limit is used up."
+  },
+  "motoradar-6662ef77": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798302989.9169476,
+   "link": "https://www.carscoops.com/2351448/zero-star-ancap-crash-test-ratings/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-6662ef77.jpg",
+   "kicker": "BEZPEČNOSŤ",
+   "headline": "Tri ázijské modely nezískali ani hviezdičku",
+   "sub": "Austrálska organizácia ANCAP zverejnila výsledky nárazových testov s nulovým hodnotením.",
+   "text": "Najnovšie bezpečnostné testy v Austrálii dopadli pre tri ázijské modely katastrofálne. Čínske autá GAC Emzoom a Foton Tunland V9 spolu s juhokórejským KGM Musso EV nezískali ani jednu hviezdičku. Problémom boli zlyhávajúce asistenčné systémy aj slabá ochrana posádky pri náraze. Pri Fotone sa dokonca roztrhol airbag vodiča.",
+   "ask": "Záleží ti pri výbere auta na bezpečnostných testoch?",
+   "image2": "images/motoradar-6662ef77-2.jpg",
+   "caption": "Záleží ti pri výbere auta na bezpečnostných testoch?\n\nZdroj: carscoops.com\n\n#crashtest #ancap #bezpecnost #auta #novinky",
+   "ai": false,
+   "doubt": "Test without a drawing, because today's picture limit is used up."
+  },
+  "motoradar-3d36f822": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798302990.0112514,
+   "link": "https://www.auto.cz/renault-ukazal-skryte-detaily-svych-aut-letadlo-ve-strese-kohout-na-skle-i-drzak-na-bagetu-163635",
+   "site": "auto.cz",
+   "image": "images/motoradar-3d36f822.jpg",
+   "kicker": "ZAUJÍMAVOSŤ",
+   "headline": "Renault ukrýva v autách tajné detaily",
+   "sub": "Francúzska značka spestrila svoje novinky vtipnými odkazmi na históriu aj kultúru.",
+   "text": "Francúzsky Renault ukázal drobné detaily, ktoré jeho návrhári ukryli do nových modelov. V streche modelu Rafale nájdeš vygravírované historické lietadlo, zatiaľ čo v elektrickom Twingu vymysleli šifru pre deti. Elektrický Renault 5 má dokonca na konzole prútený košík určený na bagetu. Tieto doplnky síce neovplyvnia jazdu, no majiteľom spravia radosť.",
+   "ask": "Našiel si už v nejakom aute podobné prekvapenie?",
+   "image2": "images/motoradar-3d36f822-2.jpg",
+   "caption": "Našiel si už v nejakom aute podobné prekvapenie?\n\nZdroj: auto.cz\n\n#renault #easteregg #design #zaujimavost #auto",
+   "ai": false,
+   "doubt": "Test without a drawing, because today's picture limit is used up."
   }
  },
  "seen": {
@@ -279,11 +330,15 @@
   "d0ff4d4a75e6cdf2": 1798189350.0545259,
   "f88ad83c93843a16": 1798192075.037999,
   "a4a306fe312e6d95": 1798192075.3468373,
-  "008d13cd73a772d3": 1798192075.562109
+  "008d13cd73a772d3": 1798192075.562109,
+  "487f784708ed2b31": 1798302989.916646,
+  "6662ef77b0ba7923": 1798302990.010924,
+  "3d36f82257089f13": 1798302990.101876
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
-  "no-ai-20261226": 1798270789.763481
+  "no-ai-20261226": 1798270789.763481,
+  "feeds-motoradar": 1798302402.6520128
  },
  "channels": {
   "motoradar": {
