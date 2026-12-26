@@ -159,7 +159,15 @@ CF_EYES = CF_MODELS[:2]   # these two can look at pictures
 # Cloudflare gives 10,000 neurons a day for free. Price per million tokens in and out:
 PRICE = {"gpt-oss-120b": (31818, 68182), "gemma-4": (9091, 27273), "mistral-small": (31876, 50488), "llama-3.3": (26668, 204805)}
 SPENT = [0.0]
-ENOUGH = 3500   # after this many a run stops polishing and replacing, so two runs a day fit into the free limit
+DAILY = 10000   # free neurons a day, new ones at midnight UTC
+ENOUGH = [3500]   # after this many a run stops polishing and replacing. Set before each run from what is left today
+
+
+def used_today(st):
+    today = time.strftime("%Y-%m-%d", time.gmtime(NOW()))
+    if st.get("ai", {}).get("day") != today:
+        st["ai"] = {"day": today, "used": 0}
+    return st["ai"]
 
 
 class Quota(Exception):
@@ -190,7 +198,7 @@ def cloudflare(prompt, schema, models=CF_MODELS, picture=None):
             log(model, r.status_code, f"{NOW() - t0:.0f}s")
             if r.ok:
                 try:
-                    j = r.json(); j = j.get("result") or j; use = j.get("usage") or {}
+                    j = r.json(); j = j.get("result") or j; use = j.get("usage") or {"prompt_tokens": len(prompt) / 3, "completion_tokens": len(r.text) / 3}
                     a, b = next((v for k, v in PRICE.items() if k in model), (0, 0))
                     SPENT[0] += (use.get("prompt_tokens", 0) * a + use.get("completion_tokens", 0) * b) / 1e6
                     return parse(j["choices"][0]["message"]["content"] or "", schema)
@@ -525,7 +533,7 @@ def polish(page, stories, drafts):
         look = [d for d in look if d["id"] in wrong]
         if not look:
             break
-        if turn < 2 and SPENT[0] < ENOUGH:
+        if turn < 2 and SPENT[0] < ENOUGH[0]:
             review(page, stories, look, wrong)
         else:
             for d in look:
@@ -773,9 +781,9 @@ def make_page(page, st):
                     raise
                 log("replacing:", e); break
             except Quota:
-                no_ai(st); held = []; break
+                SPENT[0] = DAILY; no_ai(st); held = []; break
         log(f"AI used: about {SPENT[0]:.0f} of 10000 neurons a day")
-        if SPENT[0] > ENOUGH:
+        if SPENT[0] > ENOUGH[0]:
             break
         if len(done) >= page["posts_per_run"] or not held or not good:
             break
@@ -862,12 +870,18 @@ def make():
     for page in pages():
         if (only and page["slug"] != only) or page.get("paused"):
             continue
+        today = used_today(st); left = DAILY - today["used"]; SPENT[0] = 0
+        if left < 1200 and not S.get("GEMINI_KEY"):   # not enough for even one checked post
+            no_ai(st); break
+        # before the afternoon run, keep half of what is left for it
+        ENOUGH[0] = min(3500, left / 2 if time.gmtime(NOW()).tm_hour < 14 else left - 700)
         try:
             new = make_page(page, st)
         except Quota:
-            no_ai(st); break
+            today["used"] = DAILY; no_ai(st); break
         except Exception as e:
-            log(traceback.format_exc()); say(f"⚠️ {page['name']}: {e}"); continue
+            today["used"] += round(SPENT[0]); log(traceback.format_exc()); say(f"⚠️ {page['name']}: {e}"); continue
+        today["used"] = min(DAILY, today["used"] + round(SPENT[0]))
         save(st, f"New posts: {page['name']}")   # pictures are online before you can approve them
         for pid in new:
             try:
@@ -875,6 +889,8 @@ def make():
             except Exception as e:
                 log("draft", pid, e)
         save(st)
+        if new:
+            say(f"🔋 Free AI today: about {today['used']:,} of {DAILY:,} used.")
     end = NOW() + (LISTEN * 60 if any_new else 0)
     check(st)
     while NOW() < end and any(p["status"] == "draft" and p["made"] > NOW() - 7200 for p in st["posts"].values()):

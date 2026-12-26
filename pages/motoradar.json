@@ -10,7 +10,10 @@
   "https://www.autozurnal.com/feed/",
   "https://www.auto.cz/rss",
   "https://www.thedrive.com/feed",
-  "https://insideevs.com/rss/articles/all/"
+  "https://insideevs.com/rss/articles/all/",
+  "https://www.motor1.com/rss/news/all/",
+  "https://carbuzz.com/feed/",
+  "https://www.thesupercarblog.com/feed/"
  ],
  "accent": "#d7263d",
  "posts_per_run": 3,
