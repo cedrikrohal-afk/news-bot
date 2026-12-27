@@ -328,6 +328,56 @@
    "tries": 0,
    "sent_at": 1798303791.9719672,
    "buffer_id": "6b2ff0253b7750b7ea11ffff"
+  },
+  "motoradar-da9ed34e": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798367823.2855363,
+   "link": "https://www.carscoops.com/2351841/porsche-911-gt3-cup-rally-car-kit/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-da9ed34e.jpg",
+   "kicker": "tuning",
+   "headline": "Porsche s kitem pre rallye",
+   "sub": "Belgická firma upravila staršie pretekárske autá pre šotolinu.",
+   "text": "Belgický partner značky Porsche ponúka špeciálnu sadu na úpravu starších okruhových špeciálov. Táto premena obsahuje približne 75 rôznych zmien vrátane mäkšieho podvozka a kratších prevodov. Upravené vozidlo má výkon 468 koní a špeciálne bočné okná so systémom otvárania.",
+   "ask": "Zvažuješ takúto zmenu pre svoje pretekárske auto?",
+   "image2": "images/motoradar-da9ed34e-2.jpg",
+   "caption": "Zvažuješ takúto zmenu pre svoje pretekárske auto?\n\nZdroj: carscoops.com\n\n#porsche #rallye #tuning #auto",
+   "doubt": "The second check didn't run, so read this one carefully.",
+   "ai": true
+  },
+  "motoradar-2811601a": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798367849.837085,
+   "link": "https://www.autoviny.sk/novinky/2820427/pokuta-za-pouzivanie-displeja",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-2811601a.jpg",
+   "kicker": "pokuty",
+   "headline": "Vyššie pokuty za displej",
+   "sub": "Vo Švédsku stúpnu sankcie za používanie elektroniky pri jazde.",
+   "text": "Od 15. januára zaplatíš vo Švédsku za používanie mobilu alebo displeja pokutu 178 eur. Polícia bude sledovať tvoj spôsob jazdy a zameria sa aj na telefonovanie cez handsfree. Pri rýchlosti 90 kilometrov za hodinu prejdeš za dve sekundy vzdialenosť 50 metrov.",
+   "ask": "Dávaš si pozor na cestu bez rozptyľovania?",
+   "image2": "images/motoradar-2811601a-2.jpg",
+   "caption": "Dávaš si pozor na cestu bez rozptyľovania?\n\nZdroj: autoviny.sk\n\n#pokuty #bezpecnost #svedsko #vokach",
+   "doubt": "The second check didn't run, so read this one carefully.",
+   "ai": true
+  },
+  "motoradar-780e7625": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798367863.1206849,
+   "link": "https://www.thesupercarblog.com/final-bugatti-tourbillon-prototype-spotted-in-croatia/",
+   "site": "thesupercarblog.com",
+   "image": "images/motoradar-780e7625.jpg",
+   "kicker": "superauta",
+   "headline": "Finálny prototyp Bugatti",
+   "sub": "Nový hyperšport má motor V16 a tri elektromotory.",
+   "text": "Finálny prototyp modelu Bugatti Tourbillon sa ukázal v Chorvátsku. Vozidlo zaujme dvojfarebným vzhľadom s medenou prednou časťou a sklenenou strechou. Srdcom tohto hyperšportu je atmosférický motor V16 skombinovaný s tromi elektromotormi, ktoré spolu dávajú výkon 1800 koní.",
+   "ask": "Páči sa ti tento nový unikátny dizajn?",
+   "image2": "images/motoradar-780e7625-2.jpg",
+   "caption": "Páči sa ti tento nový unikátny dizajn?\n\nZdroj: thesupercarblog.com\n\n#bugatti #hypercar #chorvatsko #auta",
+   "ai": true
   }
  },
  "seen": {
@@ -348,7 +398,10 @@
   "008d13cd73a772d3": 1798192075.562109,
   "487f784708ed2b31": 1798302989.916646,
   "6662ef77b0ba7923": 1798302990.010924,
-  "3d36f82257089f13": 1798302990.101876
+  "3d36f82257089f13": 1798302990.101876,
+  "da9ed34e4d76ca89": 1798367849.8365471,
+  "2811601aeba35d17": 1798367863.120395,
+  "780e762549524f1f": 1798367875.9088216
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -363,7 +416,7 @@
  },
  "auto": 1798367470.4804492,
  "ai": {
-  "day": "2026-12-26",
-  "used": 10000
+  "day": "2026-12-27",
+  "used": 308
  }
 }
