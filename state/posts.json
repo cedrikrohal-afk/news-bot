@@ -514,7 +514,7 @@
   },
   "motoradar-bff20f57": {
    "page": "motoradar",
-   "status": "sending",
+   "status": "published",
    "made": 1798473733.5451655,
    "link": "https://www.auto.cz/k-provereni-ojetiny-nove-staci-registracni-znacka-cebia-navic-umi-nacist-spz-i-vin-primo-z-fotky-163620",
    "site": "auto.cz",
@@ -535,7 +535,7 @@
    "tries": 0,
    "sent_at": 1798474490.2394495,
    "buffer_id": "6b328aef26472f34b8667864",
-   "asked": 1798474616.1542516
+   "asked": 1798475467.9441001
   }
  },
  "seen": {
