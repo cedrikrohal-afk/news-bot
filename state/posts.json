@@ -490,7 +490,7 @@
   },
   "motoradar-4bebf6bf": {
    "page": "motoradar",
-   "status": "sending",
+   "status": "published",
    "made": 1798473398.5510874,
    "link": "https://www.auto.cz/modernizovany-hyundai-santa-fe-chrani-kufr-pred-poskozenim-pridava-i-novy-hybridni-rezim-163641",
    "site": "auto.cz",
@@ -510,7 +510,7 @@
    "tries": 0,
    "sent_at": 1798474372.9192297,
    "buffer_id": "6b328a7ab3ada339866b1ea8",
-   "asked": 1798474468.804373
+   "asked": 1798475465.773908
   },
   "motoradar-bff20f57": {
    "page": "motoradar",
