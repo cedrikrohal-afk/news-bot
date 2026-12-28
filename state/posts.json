@@ -423,7 +423,7 @@
   },
   "motoradar-af2c49d8": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798454861.0465958,
    "link": "https://www.thesupercarblog.com/koenigsegg-sadairs-spear-sets-top-gear-track-record-dethrones-aston-martin-valkyrie/",
    "site": "thesupercarblog.com",
@@ -438,7 +438,9 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nKoenigsegg Sadair’s Spear prekonal rekord pre sériové autá so schválením do premávky. Na okruhu Top Gear zajazdil čas 1 min 08,8 sekundy, čím porazil Aston Martin Valkyrie. Za volantom sedel Stig.\n\nZvládne tvoja obľúbená značka niečo podobné?\n\nZdroj: thesupercarblog.com\n\n#koenigsegg #topgear #rekord #auta\n\n🔎 https://www.thesupercarblog.com/koenigsegg-sadairs-spear-sets-top-gear-track-record-dethrones-aston-martin-valkyrie/",
    "tg_id": 42,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798455358.6920824,
+   "buffer_id": "6b324034566862e1b5c33afb"
   },
   "motoradar-c5440914": {
    "page": "motoradar",
