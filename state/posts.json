@@ -435,7 +435,9 @@
    "ask": "Zvládne tvoja obľúbená značka niečo podobné?",
    "image2": "images/motoradar-af2c49d8-2.jpg",
    "caption": "Zvládne tvoja obľúbená značka niečo podobné?\n\nZdroj: thesupercarblog.com\n\n#koenigsegg #topgear #rekord #auta",
-   "ai": true
+   "ai": true,
+   "tg_text": "MotoRadar\n\nKoenigsegg Sadair’s Spear prekonal rekord pre sériové autá so schválením do premávky. Na okruhu Top Gear zajazdil čas 1 min 08,8 sekundy, čím porazil Aston Martin Valkyrie. Za volantom sedel Stig.\n\nZvládne tvoja obľúbená značka niečo podobné?\n\nZdroj: thesupercarblog.com\n\n#koenigsegg #topgear #rekord #auta\n\n🔎 https://www.thesupercarblog.com/koenigsegg-sadairs-spear-sets-top-gear-track-record-dethrones-aston-martin-valkyrie/",
+   "tg_id": 42
   },
   "motoradar-c5440914": {
    "page": "motoradar",
@@ -453,7 +455,9 @@
    "caption": "Chcel by si sa viezť v takomto luxuse?\n\nZdroj: carscoops.com\n\nIlustračné foto: JustAnotherCarDesigner, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#zeekr #elektromobil #luxus #auta",
    "photo": 127448787,
    "credit": "Ilustračné foto: JustAnotherCarDesigner, CC BY-SA 4.0",
-   "ai": false
+   "ai": false,
+   "tg_text": "MotoRadar\n\nLimitovaná edícia modelu 009 vznikne len v 99 kusoch. Interiér zdobí pravý nefrit, diamanty, zafíry a mesačný kameň. MPV poháňajú elektromotory s výkonom 925 koní, ktoré zvládnu nabitie z 10 na 80 percent za 10 minút.\n\nChcel by si sa viezť v takomto luxuse?\n\nZdroj: carscoops.com\n\nIlustračné foto: JustAnotherCarDesigner, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#zeekr #elektromobil #luxus #auta\n\n🔎 https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades/",
+   "tg_id": 43
   },
   "motoradar-42bfeab3": {
    "page": "motoradar",
@@ -471,7 +475,9 @@
    "caption": "Uvítal by si podobne upravené autá aj u nás?\n\nZdroj: carscoops.com\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#alfaromeo #tonale #policia #taliansko",
    "photo": 77509493,
    "credit": "Ilustračné foto: Matti Blume, CC BY-SA 4.0",
-   "ai": false
+   "ai": false,
+   "tg_text": "MotoRadar\n\nTaliansky štátny policajný zbor dostal prvú upravenú Alfu Romeo Tonale. Automobilka do nej namontovala špeciálny zadný podvozok, silnejšie brzdy Brembo a širšie pneumatiky. Posádku vpredu chránia rozkladacie balistické panely vo dverách a vzadu je priečka pre zadržaných. Oproti staršej verzii má motor výkon zvýšený na 177 koní.\n\nUvítal by si podobne upravené autá aj u nás?\n\nZdroj: carscoops.com\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#alfaromeo #tonale #policia #taliansko\n\n🔎 https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update/",
+   "tg_id": 44
   }
  },
  "seen": {
