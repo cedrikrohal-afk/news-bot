@@ -1,5 +1,5 @@
 {
- "offset": 575538644,
+ "offset": 575538648,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -461,7 +461,7 @@
   },
   "motoradar-42bfeab3": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798455274.94714,
    "link": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update/",
    "site": "carscoops.com",
@@ -477,7 +477,8 @@
    "credit": "Ilustračné foto: Matti Blume, CC BY-SA 4.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nTaliansky štátny policajný zbor dostal prvú upravenú Alfu Romeo Tonale. Automobilka do nej namontovala špeciálny zadný podvozok, silnejšie brzdy Brembo a širšie pneumatiky. Posádku vpredu chránia rozkladacie balistické panely vo dverách a vzadu je priečka pre zadržaných. Oproti staršej verzii má motor výkon zvýšený na 177 koní.\n\nUvítal by si podobne upravené autá aj u nás?\n\nZdroj: carscoops.com\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#alfaromeo #tonale #policia #taliansko\n\n🔎 https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update/",
-   "tg_id": 44
+   "tg_id": 44,
+   "tries": 0
   }
  },
  "seen": {
