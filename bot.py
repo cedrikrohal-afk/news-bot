@@ -816,7 +816,7 @@ Headline: {post['headline']}
 The archive says about the photo: {about}
 
 Answer no if:
-- {'it has nothing to do with the subject of the story, or it shows one car large and clearly, so that a follower would take it for the car of the story' if broad else 'it does not show exactly the car model of the story: another model, version, generation or clearly another look, or only the inside or a small detail' if model else 'it does not show the main thing that the story is about, or it shows something particular (a brand, a country, a person, an accident) that the story does not mention'}
+- {'it has nothing to do with the subject of the story, or it shows one car large and clearly, so that a follower would take it for the car of the story' if broad else 'it shows another car model or another generation than the story, or only the inside or a small detail. The normal car is fine for a story about a tuned, special or new version of the same model, also in another colour, because the photo is marked as illustrative' if model else 'it does not show the main thing that the story is about, or it shows something particular (a brand, a country, a person, an accident) that the story does not mention'}
 - it gives a wrong impression of the story
 - it is dark, blurred, old looking, a scan, a drawing, or the subject is small or cut off
 - a person's face is easy to recognise
