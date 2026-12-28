@@ -487,6 +487,43 @@
    "tries": 0,
    "sent_at": 1798455311.7441115,
    "buffer_id": "6b3240055e47106afe63b6e4"
+  },
+  "motoradar-4bebf6bf": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798473398.5510874,
+   "link": "https://www.auto.cz/modernizovany-hyundai-santa-fe-chrani-kufr-pred-poskozenim-pridava-i-novy-hybridni-rezim-163641",
+   "site": "auto.cz",
+   "image": "images/motoradar-4bebf6bf.jpg",
+   "kicker": "MODERNIZOVANÉ SUV",
+   "headline": "Detailnejšie info o Hyundai Santa Fe",
+   "sub": "Automobilka v Kórei zverejnila technické špecifikácie a výbavu pre faceliftovaný model.",
+   "text": "Kórejský výrobca spresnil technické údaje vynoveného modelu Santa Fe. Výkon hybridného pohonu s motorom 1,6 litra narástol na 242 koní a auto dostalo aj nový režim STAY, ktorý šetrí energiu pri státí. Značka ukázala aj systém, ktorý stráži prekážky za elektrickými zadnými dverami.",
+   "ask": "Prijal by si takúto ochranu pred poškodením aj ty?",
+   "image2": "images/motoradar-4bebf6bf-2.jpg",
+   "caption": "Prijal by si takúto ochranu pred poškodením aj ty?\n\nZdroj: auto.cz\n\nIlustračné foto: Alexander Migl, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#hyundai #santafe #suv #hybrid #autonovinky",
+   "photo": 186229214,
+   "credit": "Ilustračné foto: Alexander Migl, CC BY-SA 4.0",
+   "ai": false
+  },
+  "motoradar-bff20f57": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798473733.5451655,
+   "link": "https://www.auto.cz/k-provereni-ojetiny-nove-staci-registracni-znacka-cebia-navic-umi-nacist-spz-i-vin-primo-z-fotky-163620",
+   "site": "auto.cz",
+   "image": "images/motoradar-bff20f57.jpg",
+   "kicker": "Ojazdené autá",
+   "headline": "Overenie auta už ide aj bez zadania VIN",
+   "sub": "Spoločnosť Cebia novo umožňuje preveriť históriu vozidla podľa českej alebo slovenskej značky.",
+   "text": "Na preverenie auta teraz stačí poznať značku. Systém dokáže načítať údaje aj priamo z fotky. Odpadá tak zdĺhavé opisovanie dlhého kódu.",
+   "ask": "Vyskúšaš túto novú funkciu pri nákupe?",
+   "image2": "images/motoradar-bff20f57-2.jpg",
+   "caption": "Vyskúšaš túto novú funkciu pri nákupe?\n\nZdroj: auto.cz\n\nIlustračné foto: Robin Stott, CC BY-SA 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/2.0\n\n#autoradar #ojetiny #cebia #auta #slovensko",
+   "doubt": "Check if 'novo' is acceptable in Slovak or if 'po novom' is better.",
+   "ai": false,
+   "photo": 150226841,
+   "credit": "Ilustračné foto: Robin Stott, CC BY-SA 2.0"
   }
  },
  "seen": {
@@ -524,7 +561,11 @@
   "af2c49d88b5099d0": 1798454971.3492858,
   "c5440914d8a3af75": 1798454999.5699537,
   "58ffca5e44eaf999": 1798455010.5417733,
-  "42bfeab37d7eedf9": 1798455278.0523584
+  "42bfeab37d7eedf9": 1798455278.0523584,
+  "1815889e0ff97eb0": 1798472138.4462526,
+  "4bebf6bf626c4ad8": 1798473408.8309803,
+  "a381f83725fa9da5": 1798473408.8311741,
+  "bff20f57e2abec87": 1798473943.219681
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
