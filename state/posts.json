@@ -1,5 +1,5 @@
 {
- "offset": 575538650,
+ "offset": 575538651,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -490,7 +490,7 @@
   },
   "motoradar-4bebf6bf": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798473398.5510874,
    "link": "https://www.auto.cz/modernizovany-hyundai-santa-fe-chrani-kufr-pred-poskozenim-pridava-i-novy-hybridni-rezim-163641",
    "site": "auto.cz",
@@ -506,7 +506,8 @@
    "credit": "Ilustračné foto: Alexander Migl, CC BY-SA 4.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nKórejský výrobca spresnil technické údaje vynoveného modelu Santa Fe. Výkon hybridného pohonu s motorom 1,6 litra narástol na 242 koní a auto dostalo aj nový režim STAY, ktorý šetrí energiu pri státí. Značka ukázala aj systém, ktorý stráži prekážky za elektrickými zadnými dverami.\n\nPrijal by si takúto ochranu pred poškodením aj ty?\n\nZdroj: auto.cz\n\nIlustračné foto: Alexander Migl, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#hyundai #santafe #suv #hybrid #autonovinky\n\n🔎 https://www.auto.cz/modernizovany-hyundai-santa-fe-chrani-kufr-pred-poskozenim-pridava-i-novy-hybridni-rezim-163641",
-   "tg_id": 47
+   "tg_id": 47,
+   "tries": 0
   },
   "motoradar-bff20f57": {
    "page": "motoradar",
