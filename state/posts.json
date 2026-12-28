@@ -444,7 +444,7 @@
   },
   "motoradar-c5440914": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798454971.5678039,
    "link": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades/",
    "site": "carscoops.com",
@@ -461,7 +461,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nLimitovaná edícia modelu 009 vznikne len v 99 kusoch. Interiér zdobí pravý nefrit, diamanty, zafíry a mesačný kameň. MPV poháňajú elektromotory s výkonom 925 koní, ktoré zvládnu nabitie z 10 na 80 percent za 10 minút.\n\nChcel by si sa viezť v takomto luxuse?\n\nZdroj: carscoops.com\n\nIlustračné foto: JustAnotherCarDesigner, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#zeekr #elektromobil #luxus #auta\n\n🔎 https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades/",
    "tg_id": 43,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798455403.2570755,
+   "buffer_id": "6b324061db0813d082c6ec8a"
   },
   "motoradar-42bfeab3": {
    "page": "motoradar",
