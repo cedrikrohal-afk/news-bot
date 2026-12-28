@@ -1,5 +1,5 @@
 {
- "offset": 575538651,
+ "offset": 575538652,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -509,11 +509,12 @@
    "tg_id": 47,
    "tries": 0,
    "sent_at": 1798474372.9192297,
-   "buffer_id": "6b328a7ab3ada339866b1ea8"
+   "buffer_id": "6b328a7ab3ada339866b1ea8",
+   "asked": 1798474468.804373
   },
   "motoradar-bff20f57": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "approved",
    "made": 1798473733.5451655,
    "link": "https://www.auto.cz/k-provereni-ojetiny-nove-staci-registracni-znacka-cebia-navic-umi-nacist-spz-i-vin-primo-z-fotky-163620",
    "site": "auto.cz",
@@ -530,7 +531,8 @@
    "photo": 150226841,
    "credit": "Ilustračné foto: Robin Stott, CC BY-SA 2.0",
    "tg_text": "MotoRadar\n\nNa preverenie auta teraz stačí poznať značku. Systém dokáže načítať údaje aj priamo z fotky. Odpadá tak zdĺhavé opisovanie dlhého kódu.\n\nVyskúšaš túto novú funkciu pri nákupe?\n\nZdroj: auto.cz\n\nIlustračné foto: Robin Stott, CC BY-SA 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/2.0\n\n#autoradar #ojetiny #cebia #auta #slovensko\n\n🤔 Check if 'novo' is acceptable in Slovak or if 'po novom' is better.\n\n🔎 https://www.auto.cz/k-provereni-ojetiny-nove-staci-registracni-znacka-cebia-navic-umi-nacist-spz-i-vin-primo-z-fotky-163620",
-   "tg_id": 48
+   "tg_id": 48,
+   "tries": 0
   }
  },
  "seen": {
