@@ -420,6 +420,58 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nÚpravca Mansory ukázal nový karbónový balík pre Kupé aj Spider verziu Lamborghini Temerario. Predstavil novú kapotu, obrovské krídlo či difúzor a sľubuje zvýšenie výkonu 4.0 V8 hybridu na 1 115 koní. V interiéri ponúka aj bezpečnostné pásy v 40 farbách.\n\nPáči sa ti takýto výrazný tuningový štýl?\n\nZdroj: carscoops.com\n\n#lamborghini #temerario #mansory #tuning\n\n🔎 https://www.carscoops.com/2346422/mansory-lamborghini-temerario/",
    "tg_id": 39
+  },
+  "motoradar-af2c49d8": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798454861.0465958,
+   "link": "https://www.thesupercarblog.com/koenigsegg-sadairs-spear-sets-top-gear-track-record-dethrones-aston-martin-valkyrie/",
+   "site": "thesupercarblog.com",
+   "image": "images/motoradar-af2c49d8.jpg",
+   "kicker": "Top Gear",
+   "headline": "Koenigsegg prepísal rekord na trati",
+   "sub": "Sadair’s Spear prekonal čas vozu Aston Martin Valkyrie na okruhu.",
+   "text": "Koenigsegg Sadair’s Spear prekonal rekord pre sériové autá so schválením do premávky. Na okruhu Top Gear zajazdil čas 1 min 08,8 sekundy, čím porazil Aston Martin Valkyrie. Za volantom sedel Stig.",
+   "ask": "Zvládne tvoja obľúbená značka niečo podobné?",
+   "image2": "images/motoradar-af2c49d8-2.jpg",
+   "caption": "Zvládne tvoja obľúbená značka niečo podobné?\n\nZdroj: thesupercarblog.com\n\n#koenigsegg #topgear #rekord #auta",
+   "ai": true
+  },
+  "motoradar-c5440914": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798454971.5678039,
+   "link": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-c5440914.jpg",
+   "kicker": "Zeekr",
+   "headline": "Luxusné MPV s pravými drahokamami",
+   "sub": "Zeekr uviedol v Číne verziu 009 Guanghui Dunhuang s diamantmi a nefritom.",
+   "text": "Limitovaná edícia modelu 009 vznikne len v 99 kusoch. Interiér zdobí pravý nefrit, diamanty, zafíry a mesačný kameň. MPV poháňajú elektromotory s výkonom 925 koní, ktoré zvládnu nabitie z 10 na 80 percent za 10 minút.",
+   "ask": "Chcel by si sa viezť v takomto luxuse?",
+   "image2": "images/motoradar-c5440914-2.jpg",
+   "caption": "Chcel by si sa viezť v takomto luxuse?\n\nZdroj: carscoops.com\n\nIlustračné foto: JustAnotherCarDesigner, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#zeekr #elektromobil #luxus #auta",
+   "photo": 127448787,
+   "credit": "Ilustračné foto: JustAnotherCarDesigner, CC BY-SA 4.0",
+   "ai": false
+  },
+  "motoradar-42bfeab3": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798455274.94714,
+   "link": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-42bfeab3.jpg",
+   "kicker": "Policajné autá",
+   "headline": "Talianska polícia má vylepšenú Alfu",
+   "sub": "Alfa Romeo odovzdala policajtom model Tonale s pevnejším podvozkom, lepšími brzdami a pancierom.",
+   "text": "Taliansky štátny policajný zbor dostal prvú upravenú Alfu Romeo Tonale. Automobilka do nej namontovala špeciálny zadný podvozok, silnejšie brzdy Brembo a širšie pneumatiky. Posádku vpredu chránia rozkladacie balistické panely vo dverách a vzadu je priečka pre zadržaných. Oproti staršej verzii má motor výkon zvýšený na 177 koní.",
+   "ask": "Uvítal by si podobne upravené autá aj u nás?",
+   "image2": "images/motoradar-42bfeab3-2.jpg",
+   "caption": "Uvítal by si podobne upravené autá aj u nás?\n\nZdroj: carscoops.com\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#alfaromeo #tonale #policia #taliansko",
+   "photo": 77509493,
+   "credit": "Ilustračné foto: Matti Blume, CC BY-SA 4.0",
+   "ai": false
   }
  },
  "seen": {
@@ -453,7 +505,11 @@
   "c2ce956a7e1a8c77": 1798386297.832668,
   "1c63a644a807c4b6": 1798441130.8276544,
   "a748a6b6f81bc020": 1798441178.35955,
-  "167f42a3968531d1": 1798441750.9397924
+  "167f42a3968531d1": 1798441750.9397924,
+  "af2c49d88b5099d0": 1798454971.3492858,
+  "c5440914d8a3af75": 1798454999.5699537,
+  "58ffca5e44eaf999": 1798455010.5417733,
+  "42bfeab37d7eedf9": 1798455278.0523584
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -469,6 +525,6 @@
  "auto": 1798453881.7817078,
  "ai": {
   "day": "2026-12-28",
-  "used": 77
+  "used": 308
  }
 }
