@@ -402,6 +402,22 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nŠtát začne v novom roku automaticky posielať pokuty za chýbajúce PZP. Týka sa to okolo 140-tisíc vozidiel, ktoré nemajú poistku viac ako 30 dní. Za bežné osobné auto dostaneš pokutu 300 eur, za nepoistený príves ďalšiu. Ak do 15 dní od doručenia uzatvoríš PZP a zaplatíš, stačí 100 eur.\n\nSkontroloval si si už platnosť svojej poistky?\n\nZdroj: startstop.sk\n\n#pzp #pokuty #slovensko #doprava #vodicak\n\n🔎 https://www.startstop.sk/spravy/doprava-nehody/172212/v-januari-caka-na-motoristo-vlna-pokut-stat-ich-rozposle-140-tisic/",
    "tg_id": 36
+  },
+  "motoradar-167f42a3": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798441709.9530149,
+   "link": "https://www.carscoops.com/2346422/mansory-lamborghini-temerario/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-167f42a3.jpg",
+   "kicker": "Carbon Tuning",
+   "headline": "Mansory upravil Lamborghini Temerario",
+   "sub": "Superšport dostal karbónový balík a prísľub výkonu až 1 115 koní.",
+   "text": "Úpravca Mansory ukázal nový karbónový balík pre Kupé aj Spider verziu Lamborghini Temerario. Predstavil novú kapotu, obrovské krídlo či difúzor a sľubuje zvýšenie výkonu 4.0 V8 hybridu na 1 115 koní. V interiéri ponúka aj bezpečnostné pásy v 40 farbách.",
+   "ask": "Páči sa ti takýto výrazný tuningový štýl?",
+   "image2": "images/motoradar-167f42a3-2.jpg",
+   "caption": "Páči sa ti takýto výrazný tuningový štýl?\n\nZdroj: carscoops.com\n\n#lamborghini #temerario #mansory #tuning",
+   "ai": true
   }
  },
  "seen": {
@@ -432,7 +448,10 @@
   "ec7cdefc0ecf6400": 1798386196.2737308,
   "6cc72a02b43cc7cd": 1798386196.2737494,
   "da849d44d76b2305": 1798386205.7329662,
-  "c2ce956a7e1a8c77": 1798386297.832668
+  "c2ce956a7e1a8c77": 1798386297.832668,
+  "1c63a644a807c4b6": 1798441130.8276544,
+  "a748a6b6f81bc020": 1798441178.35955,
+  "167f42a3968531d1": 1798441750.9397924
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -447,7 +466,7 @@
  },
  "auto": 1798385496.292762,
  "ai": {
-  "day": "2026-12-27",
-  "used": 1001
+  "day": "2026-12-28",
+  "used": 77
  }
 }
