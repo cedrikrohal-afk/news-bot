@@ -5,6 +5,9 @@ on:   # started by the Cloudflare timer, GitHub's own schedule runs hours late
       page:
         description: "Only this page (empty = all)"
         default: ""
+      posts:
+        description: "How many posts (empty = as in the page settings)"
+        default: ""
       auto:
         description: "Started by the timer"
         default: ""
@@ -35,4 +38,5 @@ jobs:
           # Instagram keys, one line per page (the setup file adds them)
           IG_MOTORADAR: ${{ secrets.IG_MOTORADAR }}
           ONLY_PAGE: ${{ inputs.page }}
+          POSTS: ${{ inputs.posts }}
           AUTO: ${{ inputs.auto }}

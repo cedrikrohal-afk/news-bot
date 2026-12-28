@@ -1048,7 +1048,7 @@ def no_ai(st):
 
 
 def make_page(page, st):
-    page["posts_per_run"] = max(1, min(int(page.get("posts_per_run", 3)), 10))
+    page["posts_per_run"] = max(1, min(int(os.environ.get("POSTS") or page.get("posts_per_run", 3)), 10))
     if page.get("language", "Slovak") == "Slovak" and None in (spell(["auto"], "sk_SK"), spell(["auto"], "cs_CZ")):
         warn(st, "spell", "The spell checker did not install this time, so Czech words can slip through. Read the posts carefully.")
     items = collect(page, st)
