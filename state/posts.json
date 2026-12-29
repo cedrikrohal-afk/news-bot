@@ -586,7 +586,7 @@
   },
   "motoradar-4dc4c033": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798542598.1004133,
    "link": "https://www.startstop.sk/spravy/news/172967/byd-rozdava-funkciu-za-ktoru-si-konkurencia-nechava-platit/",
    "site": "startstop.sk",
@@ -604,7 +604,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nAutomobilka BYD začala posielať majiteľom vzdialenú aktualizáciu, ktorá prináša navigáciu v meste. Systém využíva kamery a radary na sledovanie okolia bez drahého lidaru. Aktualizácia zatiaľ mieri na čínsky trh v niekoľkých vlnách do konca februára 2027.\n\nVyužívaš podobných asistentov pri jazde?\n\nZdroj: startstop.sk\n\nIlustračné foto: Kazyakuruma, CC0, Wikimedia Commons, orezané\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.en\n\n#motoradar #byd #aktualizacia #auta\n\n🤔 Check if mentioning February 2027 is correct based on the article.\n\n🔎 https://www.startstop.sk/spravy/news/172967/byd-rozdava-funkciu-za-ktoru-si-konkurencia-nechava-platit/",
    "tg_id": 54,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798542954.9173841,
+   "buffer_id": "6b3396607e0aa6b99b21d361"
   }
  },
  "seen": {
