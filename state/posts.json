@@ -539,7 +539,7 @@
   },
   "motoradar-748f2833": {
    "page": "motoradar",
-   "status": "sending",
+   "status": "published",
    "made": 1798541158.180837,
    "link": "https://www.auto.cz/60-let-toyoty-corolla-ikona-slavi-sedesat-163051",
    "site": "auto.cz",
@@ -559,7 +559,7 @@
    "tries": 0,
    "sent_at": 1798542832.42252,
    "buffer_id": "6b3395e6b7d19f5a76ea0cc8",
-   "asked": 1798542895.3221333
+   "asked": 1798543866.1226807
   },
   "motoradar-10f073e3": {
    "page": "motoradar",
