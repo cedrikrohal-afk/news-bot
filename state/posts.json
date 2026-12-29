@@ -1,5 +1,5 @@
 {
- "offset": 575538652,
+ "offset": 575538653,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -539,7 +539,7 @@
   },
   "motoradar-748f2833": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798541158.180837,
    "link": "https://www.auto.cz/60-let-toyoty-corolla-ikona-slavi-sedesat-163051",
    "site": "auto.cz",
@@ -555,7 +555,8 @@
    "credit": "Ilustračné foto: louisznl from Netherlands, CC BY 2.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nToyota Corolla vznikla vo viac ako 57 miliónoch kusov a je najpredávanejším autom na svete. Výrobca oslávil jej 60. výročie v holandskom múzeu Louwman, kde vedľa seba vystavil všetky jej generácie.\n\nPoznáš históriu tohto slávneho auta?\n\nZdroj: auto.cz\n\nIlustračné foto: louisznl from Netherlands, CC BY 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/2.0\n\n#toyota #corolla #vyrocie #auta\n\n🔎 https://www.auto.cz/60-let-toyoty-corolla-ikona-slavi-sedesat-163051",
-   "tg_id": 52
+   "tg_id": 52,
+   "tries": 0
   },
   "motoradar-10f073e3": {
    "page": "motoradar",
