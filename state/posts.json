@@ -563,7 +563,7 @@
   },
   "motoradar-10f073e3": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798541160.7825212,
    "link": "https://www.startstop.sk/spravy/elektromobilita/172933/geely-posiela-do-eu-sedan-s-vykonom-570-koni-a-spotrebou-pod-10-kwh-100-km/",
    "site": "startstop.sk",
@@ -580,7 +580,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nČínska značka Geely ohlásila európsku premiéru sedanu Galaxy TT, ktorý predstaví 8. januára na autosalóne v Bruseli. Model s pohonom všetkých kolies dosiahol rekord v energetickej účinnosti elektrického pohonu. Na vybrané trhy v Európe má doraziť v roku 2027.\n\nZaujal ťa tento elektromobil?\n\nZdroj: startstop.sk\n\nIlustračné foto: JustAnotherCarDesigner, CC0, Wikimedia Commons, orezané\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.en\n\n#geely #elektromobil #brusel #auta\n\n🔎 https://www.startstop.sk/spravy/elektromobilita/172933/geely-posiela-do-eu-sedan-s-vykonom-570-koni-a-spotrebou-pod-10-kwh-100-km/",
    "tg_id": 53,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798542910.2202551,
+   "buffer_id": "6b3396323dd7e557e4143548"
   },
   "motoradar-4dc4c033": {
    "page": "motoradar",
