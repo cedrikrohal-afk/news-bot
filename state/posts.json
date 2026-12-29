@@ -658,7 +658,7 @@
   },
   "motoradar-1591348a": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798559797.430893,
    "link": "https://www.electrive.com/2026/12/29/byd-introduces-flash-charging-to-its-electric-trucks/",
    "site": "electrive.com",
@@ -676,7 +676,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nSystém zabezpečí rýchle doplnenie energie. Zvládne to z desať na sedemdesiat percent za osem minút. Funguje to aj v mrazoch.\n\nVyskúšaš to v praxi?\n\nZdroj: electrive.com\n\nIlustračné foto: JustAnotherCarDesigner, CC0, Wikimedia Commons, orezané\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.en\n\n#motoradar #elektromobily #byd #nakladaky #technologie\n\n🤔 Check if the headline clearly avoids calling the technology itself new.\n\n🔎 https://www.electrive.com/2026/12/29/byd-introduces-flash-charging-to-its-electric-trucks/",
    "tg_id": 58,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798559943.782003,
+   "buffer_id": "6b33d8bd131484acae09e4d0"
   }
  },
  "seen": {
