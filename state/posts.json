@@ -634,7 +634,7 @@
   },
   "motoradar-89abb680": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798559476.5028408,
    "link": "https://www.thesupercarblog.com/did-a-florida-tuner-just-build-the-worlds-most-powerful-ford-mustang-gtd/",
    "site": "thesupercarblog.com",
@@ -652,7 +652,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nÚprava priniesla obrovský nárast výkonu na zadných kolesách. Zmena sa dotkla aj výfuku a chladiaceho systému. Majiteľ svoje auto opisuje ako neskutočne divoké.\n\nKoľko koní by stačilo tebe?\n\nZdroj: thesupercarblog.com\n\nIlustračné foto: Charles from Port Chester, New York, CC BY 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/2.0\n\n#tuning #mustang #ford #auta\n\n🤔 Check if wheel horsepower should be translated directly or kept as is in Slovak context.\n\n🔎 https://www.thesupercarblog.com/did-a-florida-tuner-just-build-the-worlds-most-powerful-ford-mustang-gtd/",
    "tg_id": 57,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798559897.901438,
+   "buffer_id": "6b33d88f929979eff7501b8c"
   },
   "motoradar-1591348a": {
    "page": "motoradar",
