@@ -1,5 +1,5 @@
 {
- "offset": 575538653,
+ "offset": 575538655,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -558,11 +558,12 @@
    "tg_id": 52,
    "tries": 0,
    "sent_at": 1798542832.42252,
-   "buffer_id": "6b3395e6b7d19f5a76ea0cc8"
+   "buffer_id": "6b3395e6b7d19f5a76ea0cc8",
+   "asked": 1798542895.3221333
   },
   "motoradar-10f073e3": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "approved",
    "made": 1798541160.7825212,
    "link": "https://www.startstop.sk/spravy/elektromobilita/172933/geely-posiela-do-eu-sedan-s-vykonom-570-koni-a-spotrebou-pod-10-kwh-100-km/",
    "site": "startstop.sk",
@@ -578,11 +579,12 @@
    "credit": "Ilustračné foto: JustAnotherCarDesigner, CC0",
    "ai": false,
    "tg_text": "MotoRadar\n\nČínska značka Geely ohlásila európsku premiéru sedanu Galaxy TT, ktorý predstaví 8. januára na autosalóne v Bruseli. Model s pohonom všetkých kolies dosiahol rekord v energetickej účinnosti elektrického pohonu. Na vybrané trhy v Európe má doraziť v roku 2027.\n\nZaujal ťa tento elektromobil?\n\nZdroj: startstop.sk\n\nIlustračné foto: JustAnotherCarDesigner, CC0, Wikimedia Commons, orezané\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.en\n\n#geely #elektromobil #brusel #auta\n\n🔎 https://www.startstop.sk/spravy/elektromobilita/172933/geely-posiela-do-eu-sedan-s-vykonom-570-koni-a-spotrebou-pod-10-kwh-100-km/",
-   "tg_id": 53
+   "tg_id": 53,
+   "tries": 0
   },
   "motoradar-4dc4c033": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "approved",
    "made": 1798542598.1004133,
    "link": "https://www.startstop.sk/spravy/news/172967/byd-rozdava-funkciu-za-ktoru-si-konkurencia-nechava-platit/",
    "site": "startstop.sk",
@@ -599,7 +601,8 @@
    "credit": "Ilustračné foto: Kazyakuruma, CC0",
    "ai": false,
    "tg_text": "MotoRadar\n\nAutomobilka BYD začala posielať majiteľom vzdialenú aktualizáciu, ktorá prináša navigáciu v meste. Systém využíva kamery a radary na sledovanie okolia bez drahého lidaru. Aktualizácia zatiaľ mieri na čínsky trh v niekoľkých vlnách do konca februára 2027.\n\nVyužívaš podobných asistentov pri jazde?\n\nZdroj: startstop.sk\n\nIlustračné foto: Kazyakuruma, CC0, Wikimedia Commons, orezané\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.en\n\n#motoradar #byd #aktualizacia #auta\n\n🤔 Check if mentioning February 2027 is correct based on the article.\n\n🔎 https://www.startstop.sk/spravy/news/172967/byd-rozdava-funkciu-za-ktoru-si-konkurencia-nechava-platit/",
-   "tg_id": 54
+   "tg_id": 54,
+   "tries": 0
   }
  },
  "seen": {
