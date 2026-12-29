@@ -1,5 +1,5 @@
 {
- "offset": 575538655,
+ "offset": 575538656,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -610,7 +610,7 @@
   },
   "motoradar-0b8bf89c": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798558901.6844237,
    "link": "https://www.autoviny.sk/novinky/2820896/bmw-moze-zhoriet",
    "site": "autoviny.sk",
@@ -627,7 +627,8 @@
    "credit": "Ilustračné foto: Zongxianglee, CC BY 4.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nZvolávacia akcia sa týka vybraných benzínových BMW vyrobených od decembra 2009 do mája 2019. Cez konektor sa môže dostať vlhkosť ku kontaktom a spôsobiť skrat, ktorý hrozí požiarom aj pri vypnutom motore. Over si 17-znakové VIN číslo v oficiálnom vyhľadávači zvolávačiek. Ak sa ťa problém týka, autorizovaný servis chybu opraví zadarmo.\n\nSkontroloval si už niekedy VIN svojho auta?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Zongxianglee, CC BY 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/4.0\n\n#bmw #zvolavacka #bezpecnost #jazdenky #motoradar\n\n🤔 Check if the dates in the caption strictly match the article.\n\n🔎 https://www.autoviny.sk/novinky/2820896/bmw-moze-zhoriet",
-   "tg_id": 56
+   "tg_id": 56,
+   "tries": 0
   },
   "motoradar-89abb680": {
    "page": "motoradar",
