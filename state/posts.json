@@ -607,6 +607,63 @@
    "tries": 0,
    "sent_at": 1798542954.9173841,
    "buffer_id": "6b3396607e0aa6b99b21d361"
+  },
+  "motoradar-0b8bf89c": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798558901.6844237,
+   "link": "https://www.autoviny.sk/novinky/2820896/bmw-moze-zhoriet",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-0b8bf89c.jpg",
+   "kicker": "Bezpečnosť",
+   "headline": "BMW zvoláva staršie autá pre riziko požiaru",
+   "sub": "Problémom je chybný konektor čerpadla chladiacej kvapaliny. Auto môže zhorieť aj zaparkované.",
+   "text": "Zvolávacia akcia sa týka vybraných benzínových BMW vyrobených od decembra 2009 do mája 2019. Cez konektor sa môže dostať vlhkosť ku kontaktom a spôsobiť skrat, ktorý hrozí požiarom aj pri vypnutom motore. Over si 17-znakové VIN číslo v oficiálnom vyhľadávači zvolávačiek. Ak sa ťa problém týka, autorizovaný servis chybu opraví zadarmo.",
+   "ask": "Skontroloval si už niekedy VIN svojho auta?",
+   "image2": "images/motoradar-0b8bf89c-2.jpg",
+   "caption": "Skontroloval si už niekedy VIN svojho auta?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Zongxianglee, CC BY 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/4.0\n\n#bmw #zvolavacka #bezpecnost #jazdenky #motoradar",
+   "doubt": "Check if the dates in the caption strictly match the article.",
+   "photo": 188001522,
+   "credit": "Ilustračné foto: Zongxianglee, CC BY 4.0",
+   "ai": false
+  },
+  "motoradar-89abb680": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798559476.5028408,
+   "link": "https://www.thesupercarblog.com/did-a-florida-tuner-just-build-the-worlds-most-powerful-ford-mustang-gtd/",
+   "site": "thesupercarblog.com",
+   "image": "images/motoradar-89abb680.jpg",
+   "kicker": "Tuning",
+   "headline": "Extrémny Ford Mustang GTD",
+   "sub": "Americký špeciál dostal obrovský výkon vďaka novým úpravám.",
+   "text": "Úprava priniesla obrovský nárast výkonu na zadných kolesách. Zmena sa dotkla aj výfuku a chladiaceho systému. Majiteľ svoje auto opisuje ako neskutočne divoké.",
+   "ask": "Koľko koní by stačilo tebe?",
+   "image2": "images/motoradar-89abb680-2.jpg",
+   "caption": "Koľko koní by stačilo tebe?\n\nZdroj: thesupercarblog.com\n\nIlustračné foto: Charles from Port Chester, New York, CC BY 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/2.0\n\n#tuning #mustang #ford #auta",
+   "doubt": "Check if wheel horsepower should be translated directly or kept as is in Slovak context.",
+   "photo": 147120636,
+   "credit": "Ilustračné foto: Charles from Port Chester, New York, CC BY 2.0",
+   "ai": false
+  },
+  "motoradar-1591348a": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798559797.430893,
+   "link": "https://www.electrive.com/2026/12/29/byd-introduces-flash-charging-to-its-electric-trucks/",
+   "site": "electrive.com",
+   "image": "images/motoradar-1591348a.jpg",
+   "kicker": "Elektrické nákladiaky",
+   "headline": "Nabíjanie pre nákladiaky",
+   "sub": "BYD prináša nabíjanie s tisícvoltovou architektúrou do úžitkových vozidiel.",
+   "text": "Systém zabezpečí rýchle doplnenie energie. Zvládne to z desať na sedemdesiat percent za osem minút. Funguje to aj v mrazoch.",
+   "ask": "Vyskúšaš to v praxi?",
+   "image2": "images/motoradar-1591348a-2.jpg",
+   "caption": "Vyskúšaš to v praxi?\n\nZdroj: electrive.com\n\nIlustračné foto: JustAnotherCarDesigner, CC0, Wikimedia Commons, orezané\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.en\n\n#motoradar #elektromobily #byd #nakladaky #technologie",
+   "doubt": "Check if the headline clearly avoids calling the technology itself new.",
+   "photo": 200588300,
+   "credit": "Ilustračné foto: JustAnotherCarDesigner, CC0",
+   "ai": false
   }
  },
  "seen": {
@@ -652,7 +709,16 @@
   "c9dc9ae7a2fcded7": 1798540350.7180471,
   "748f283343336a1b": 1798541160.5626285,
   "10f073e3a365fb56": 1798541173.262038,
-  "4dc4c033e1b743f4": 1798542611.6514983
+  "4dc4c033e1b743f4": 1798542611.6514983,
+  "5111edb9170647bf": 1798558402.4086025,
+  "e821dc2cb2d61eda": 1798558901.5427554,
+  "0b8bf89c5ff7fbef": 1798558920.688864,
+  "f67f2863f2953459": 1798558926.2373602,
+  "b8cd691da868bb07": 1798559385.9096837,
+  "19540703bc2e0618": 1798559422.929848,
+  "89abb680b4b57657": 1798559490.0109656,
+  "7b334d4310b75a93": 1798559640.0848107,
+  "1591348a8909ddfe": 1798559811.7706606
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -668,6 +734,6 @@
  "auto": 1798558270.433391,
  "ai": {
   "day": "2026-12-29",
-  "used": 0
+  "used": 462
  }
 }
