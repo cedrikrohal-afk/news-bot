@@ -1,5 +1,5 @@
 {
- "offset": 575538656,
+ "offset": 575538658,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -634,7 +634,7 @@
   },
   "motoradar-89abb680": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798559476.5028408,
    "link": "https://www.thesupercarblog.com/did-a-florida-tuner-just-build-the-worlds-most-powerful-ford-mustang-gtd/",
    "site": "thesupercarblog.com",
@@ -651,11 +651,12 @@
    "credit": "Ilustračné foto: Charles from Port Chester, New York, CC BY 2.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nÚprava priniesla obrovský nárast výkonu na zadných kolesách. Zmena sa dotkla aj výfuku a chladiaceho systému. Majiteľ svoje auto opisuje ako neskutočne divoké.\n\nKoľko koní by stačilo tebe?\n\nZdroj: thesupercarblog.com\n\nIlustračné foto: Charles from Port Chester, New York, CC BY 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/2.0\n\n#tuning #mustang #ford #auta\n\n🤔 Check if wheel horsepower should be translated directly or kept as is in Slovak context.\n\n🔎 https://www.thesupercarblog.com/did-a-florida-tuner-just-build-the-worlds-most-powerful-ford-mustang-gtd/",
-   "tg_id": 57
+   "tg_id": 57,
+   "tries": 0
   },
   "motoradar-1591348a": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "approved",
    "made": 1798559797.430893,
    "link": "https://www.electrive.com/2026/12/29/byd-introduces-flash-charging-to-its-electric-trucks/",
    "site": "electrive.com",
@@ -672,7 +673,8 @@
    "credit": "Ilustračné foto: JustAnotherCarDesigner, CC0",
    "ai": false,
    "tg_text": "MotoRadar\n\nSystém zabezpečí rýchle doplnenie energie. Zvládne to z desať na sedemdesiat percent za osem minút. Funguje to aj v mrazoch.\n\nVyskúšaš to v praxi?\n\nZdroj: electrive.com\n\nIlustračné foto: JustAnotherCarDesigner, CC0, Wikimedia Commons, orezané\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.en\n\n#motoradar #elektromobily #byd #nakladaky #technologie\n\n🤔 Check if the headline clearly avoids calling the technology itself new.\n\n🔎 https://www.electrive.com/2026/12/29/byd-introduces-flash-charging-to-its-electric-trucks/",
-   "tg_id": 58
+   "tg_id": 58,
+   "tries": 0
   }
  },
  "seen": {
