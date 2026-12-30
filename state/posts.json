@@ -679,6 +679,60 @@
    "tries": 0,
    "sent_at": 1798559943.782003,
    "buffer_id": "6b33d8bd131484acae09e4d0"
+  },
+  "motoradar-55b12cd2": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798627257.6166024,
+   "link": "https://www.carscoops.com/2358541/toyota-could-supply-nissan-hybrids/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-55b12cd2.jpg",
+   "kicker": "Japonská rivalita",
+   "headline": "Toyota možno dodá svoje hybridy Nissanu",
+   "sub": "Prekvapivá spolupráca dvoch konkurentov by mohla znížiť náklady na vývoj.",
+   "text": "Trh s autami čelí veľkému tlaku a japonské automobilky premýšľajú, ako ušetriť. Podľa správ z Japonska by Toyota mohla začať dodávať svoje hybridné systémy konkurentovi Nissan. Pre Nissan by to znamenalo nižšie náklady na vývoj a pre Toyotu nový zdroj príjmov. Toyota však poprela, že by plánovala kúpiť v Nissane podiel.",
+   "ask": "Šli by ste do Nissanu s technikou od Toyoty?",
+   "image2": "images/motoradar-55b12cd2-2.jpg",
+   "caption": "Šli by ste do Nissanu s technikou od Toyoty?\n\nZdroj: carscoops.com\n\nIlustračné foto: Marek Ślusarczyk ( Tupungato ) Photo portfolio, CC BY 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/3.0\n\n#toyota #nissan #hybrid #automobilky",
+   "ai": false,
+   "photo": 116381354,
+   "credit": "Ilustračné foto: Marek Ślusarczyk ( Tupungato ) Photo portfolio, CC BY 3.0"
+  },
+  "motoradar-5c349fc3": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798627601.0181012,
+   "link": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-5c349fc3.jpg",
+   "kicker": "AUTO NOVINKY",
+   "headline": "Tesla sprísnila pravidlá pre Cybercab",
+   "sub": "Majiteľom hrozí pokuta 50-tisíc dolárov, odobratie vozidla aj jeho diaľkové zablokovanie.",
+   "text": "Tesla zaviedla prísne podmienky pre Cybercab. Ak sa ho pokúsiš predať bez súhlasu výrobcu, hrozí ti pokuta 50 000 dolárov alebo plná hodnota z predaja. Tesla si vyhradzuje právo auto kedykoľvek odkúpiť a pri porušení zmluvy ho môže na diaľku deaktivovať. Taktiež vyžaduje prítomnosť majiteľa pri každej jazde.",
+   "ask": "Zaujali by ťa takéto podmienky pri kúpe auta?",
+   "image2": "images/motoradar-5c349fc3-2.jpg",
+   "caption": "Zaujali by ťa takéto podmienky pri kúpe auta?\n\nZdroj: carscoops.com\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0/deed.en\n\n#tesla #cybercab #autonovinky #elektromobil",
+   "photo": 202920995,
+   "credit": "Ilustračné foto: Matti Blume, CC BY-SA 4.0",
+   "ai": false
+  },
+  "motoradar-1dd01e70": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798627622.783173,
+   "link": "https://www.autoviny.sk/novinky/2821028/blikajuca-zelena-na-semaforoch",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-1dd01e70.jpg",
+   "kicker": "DOPRAVNÉ PREDPISY",
+   "headline": "Rakúsko mení pokuty na križovatkách",
+   "sub": "Platiť sa bude aj za vojdenie do križovatky na zelenú, ak v nej zostaneš blokovať premávku.",
+   "text": "Od 1. januára 2027 sa v Rakúsku zjednocujú a zvyšujú poštové pokuty za dopravné priestupky. Po novom zaplatíš 80 eur, ak vojdeš do križovatky a zostaneš v nej blokovať cestu, hoci si vošiel ešte na zelenú. Prejazd na žltú ťa vyjde na 70 eur a na červenú na 100 eur.",
+   "ask": "Dávaš si v hustej premávke pozor na zablokovanie križovatky?",
+   "image2": "images/motoradar-1dd01e70-2.jpg",
+   "caption": "Dávaš si v hustej premávke pozor na zablokovanie križovatky?\n\nZdroj: autoviny.sk\n\nIlustračné foto: aismallard, CC BY-SA 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0\n\n#rakusko #pokuty #semafor #vodic",
+   "photo": 115529724,
+   "credit": "Ilustračné foto: aismallard, CC BY-SA 3.0",
+   "ai": false
   }
  },
  "seen": {
@@ -733,7 +787,12 @@
   "19540703bc2e0618": 1798559422.929848,
   "89abb680b4b57657": 1798559490.0109656,
   "7b334d4310b75a93": 1798559640.0848107,
-  "1591348a8909ddfe": 1798559811.7706606
+  "1591348a8909ddfe": 1798559811.7706606,
+  "3acf1e7b54f4777e": 1798626832.6129646,
+  "55b12cd2d0860d28": 1798627302.8073635,
+  "db4a55bc4371c3b3": 1798627302.807535,
+  "5c349fc3d465693d": 1798627622.5976477,
+  "1dd01e70ff49e083": 1798627631.3392587
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -748,7 +807,7 @@
  },
  "auto": 1798626668.1976333,
  "ai": {
-  "day": "2026-12-29",
-  "used": 462
+  "day": "2026-12-30",
+  "used": 0
  }
 }
