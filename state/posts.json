@@ -705,7 +705,7 @@
   },
   "motoradar-5c349fc3": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798627601.0181012,
    "link": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/",
    "site": "carscoops.com",
@@ -722,7 +722,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nTesla zaviedla prísne podmienky pre Cybercab. Ak sa ho pokúsiš predať bez súhlasu výrobcu, hrozí ti pokuta 50 000 dolárov alebo plná hodnota z predaja. Tesla si vyhradzuje právo auto kedykoľvek odkúpiť a pri porušení zmluvy ho môže na diaľku deaktivovať. Taktiež vyžaduje prítomnosť majiteľa pri každej jazde.\n\nZaujali by ťa takéto podmienky pri kúpe auta?\n\nZdroj: carscoops.com\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0/deed.en\n\n#tesla #cybercab #autonovinky #elektromobil\n\n🔎 https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/",
    "tg_id": 61,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798627741.3144126,
+   "buffer_id": "6b34e19383506ddadd37fa79"
   },
   "motoradar-1dd01e70": {
    "page": "motoradar",
