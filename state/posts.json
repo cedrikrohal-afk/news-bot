@@ -1,5 +1,5 @@
 {
- "offset": 575538661,
+ "offset": 575538662,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -751,7 +751,7 @@
   },
   "motoradar-db551eda": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798645143.2180223,
    "link": "https://www.auto.cz/bmw-i4-konci-v-unoru-ho-bude-nasledovat-i-spalovaci-rada-4-gran-coupe-163646",
    "site": "auto.cz",
@@ -768,7 +768,8 @@
    "credit": "Ilustračné foto: Matti Blume, CC BY-SA 4.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nPosledné elektrické BMW i4 zišlo z montážnej linky v Mníchove začiatkom decembra. Vo februári 2027 ho bude nasledovať aj spaľovací variant 4 Gran Coupé. Automobilka pre oba modely neplánuje priamych nástupcov.\n\nPlánuješ kúpu niektorého z týchto áut zo skladových zásob?\n\nZdroj: auto.cz\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0/deed.en\n\n#bmw #automobily #novinky #zaujimavosti\n\n🤔 Check if 'vo februári' is grammatically correct instead of 'v februári'.\n\n🔎 https://www.auto.cz/bmw-i4-konci-v-unoru-ho-bude-nasledovat-i-spalovaci-rada-4-gran-coupe-163646",
-   "tg_id": 64
+   "tg_id": 64,
+   "tries": 0
   },
   "motoradar-34497d62": {
    "page": "motoradar",
