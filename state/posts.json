@@ -797,7 +797,7 @@
   },
   "motoradar-afcc75e9": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798646249.6021392,
    "link": "https://www.autozurnal.com/cupra-leon-vz-tcr-499-kusov-inspirovanych-motorsportom",
    "site": "autozurnal.com",
@@ -812,7 +812,9 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nCupra Leon VZ TCR dostala dvojlitrový štvorvalec s výkonom 325 koní a z nuly na stovku zrýchli za 5,3 sekundy. Maximálka dosahuje 270 km/h a predné kolesá krotí uzávierka diferenciálu aj výkonné brzdy Akebono. Prvé kusy dorazia k zákazníkom začiatkom budúceho roka.\n\nVzal by si ho radšej na okresky alebo na okruh?\n\nZdroj: autozurnal.com\n\n#cupra #leon #tcr #auto #tuning\n\n🔎 https://www.autozurnal.com/cupra-leon-vz-tcr-499-kusov-inspirovanych-motorsportom",
    "tg_id": 66,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798646529.0416462,
+   "buffer_id": "6b352af62d966fc1e3b0e986"
   }
  },
  "seen": {
