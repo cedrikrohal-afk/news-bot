@@ -748,6 +748,58 @@
    "tries": 0,
    "sent_at": 1798627786.0593557,
    "buffer_id": "6b34e1bf131484acae758172"
+  },
+  "motoradar-db551eda": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798645143.2180223,
+   "link": "https://www.auto.cz/bmw-i4-konci-v-unoru-ho-bude-nasledovat-i-spalovaci-rada-4-gran-coupe-163646",
+   "site": "auto.cz",
+   "image": "images/motoradar-db551eda.jpg",
+   "kicker": "Automobily",
+   "headline": "BMW končí výrobu dvoch modelov",
+   "sub": "Elektrické i4 už opustilo fabriku a spaľovacie gran coupé skončí vo februári.",
+   "text": "Posledné elektrické BMW i4 zišlo z montážnej linky v Mníchove začiatkom decembra. Vo februári 2027 ho bude nasledovať aj spaľovací variant 4 Gran Coupé. Automobilka pre oba modely neplánuje priamych nástupcov.",
+   "ask": "Plánuješ kúpu niektorého z týchto áut zo skladových zásob?",
+   "image2": "images/motoradar-db551eda-2.jpg",
+   "caption": "Plánuješ kúpu niektorého z týchto áut zo skladových zásob?\n\nZdroj: auto.cz\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0/deed.en\n\n#bmw #automobily #novinky #zaujimavosti",
+   "doubt": "Check if 'vo februári' is grammatically correct instead of 'v februári'.",
+   "photo": 138560795,
+   "credit": "Ilustračné foto: Matti Blume, CC BY-SA 4.0",
+   "ai": false
+  },
+  "motoradar-34497d62": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798645286.350879,
+   "link": "https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-34497d62.jpg",
+   "kicker": "Novinky",
+   "headline": "Porsche chystá špeciálny model",
+   "sub": "Automobilka plánuje limitovanú novinku s manuálnou prevodovkou.",
+   "text": "Značka pripravuje špeciálnu verziu inšpirovanú historickým modelom 930 Turbo. Vyrábať sa má v obmedzenom počte 1974 kusov. Pod kapotou sa objaví šesťvalcový motor. Zaujímavosťou je nová prevodovka fungujúca s pedálom a kulisou radenia.",
+   "ask": "Plánuješ si takúto jazdu vyskúšať?",
+   "image2": "images/motoradar-34497d62-2.jpg",
+   "caption": "Plánuješ si takúto jazdu vyskúšať?\n\nZdroj: carscoops.com\n\n#porsche #auta #novinky #zaujimavosti",
+   "doubt": "Check if the description of the simulated manual transmission makes sense in Slovak context.",
+   "ai": true
+  },
+  "motoradar-afcc75e9": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798646249.6021392,
+   "link": "https://www.autozurnal.com/cupra-leon-vz-tcr-499-kusov-inspirovanych-motorsportom",
+   "site": "autozurnal.com",
+   "image": "images/motoradar-afcc75e9.jpg",
+   "kicker": "Novinka",
+   "headline": "Limitovaný hatchback má 325 koní",
+   "sub": "Cupra vyrobí len 499 kusov tohto špeciálu inšpirovaného okruhmi pre bežné cesty.",
+   "text": "Cupra Leon VZ TCR dostala dvojlitrový štvorvalec s výkonom 325 koní a z nuly na stovku zrýchli za 5,3 sekundy. Maximálka dosahuje 270 km/h a predné kolesá krotí uzávierka diferenciálu aj výkonné brzdy Akebono. Prvé kusy dorazia k zákazníkom začiatkom budúceho roka.",
+   "ask": "Vzal by si ho radšej na okresky alebo na okruh?",
+   "image2": "images/motoradar-afcc75e9-2.jpg",
+   "caption": "Vzal by si ho radšej na okresky alebo na okruh?\n\nZdroj: autozurnal.com\n\n#cupra #leon #tcr #auto #tuning",
+   "ai": true
   }
  },
  "seen": {
@@ -807,7 +859,14 @@
   "55b12cd2d0860d28": 1798627302.8073635,
   "db4a55bc4371c3b3": 1798627302.807535,
   "5c349fc3d465693d": 1798627622.5976477,
-  "1dd01e70ff49e083": 1798627631.3392587
+  "1dd01e70ff49e083": 1798627631.3392587,
+  "9ff53f23bc0380bd": 1798644957.1719725,
+  "11e3d6aeded914c8": 1798644957.171996,
+  "db551eda0476ff10": 1798645156.7235913,
+  "43844c4ed29b6109": 1798645172.4225786,
+  "34497d6275a7ef7b": 1798645375.433157,
+  "56bd73bbe46eae80": 1798645382.2556171,
+  "afcc75e9deacfd1c": 1798646365.5729382
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -823,6 +882,6 @@
  "auto": 1798644669.3297737,
  "ai": {
   "day": "2026-12-30",
-  "used": 0
+  "used": 693
  }
 }
