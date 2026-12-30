@@ -728,7 +728,7 @@
   },
   "motoradar-1dd01e70": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798627622.783173,
    "link": "https://www.autoviny.sk/novinky/2821028/blikajuca-zelena-na-semaforoch",
    "site": "autoviny.sk",
@@ -745,7 +745,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nOd 1. januára 2027 sa v Rakúsku zjednocujú a zvyšujú poštové pokuty za dopravné priestupky. Po novom zaplatíš 80 eur, ak vojdeš do križovatky a zostaneš v nej blokovať cestu, hoci si vošiel ešte na zelenú. Prejazd na žltú ťa vyjde na 70 eur a na červenú na 100 eur.\n\nDávaš si v hustej premávke pozor na zablokovanie križovatky?\n\nZdroj: autoviny.sk\n\nIlustračné foto: aismallard, CC BY-SA 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0\n\n#rakusko #pokuty #semafor #vodic\n\n🔎 https://www.autoviny.sk/novinky/2821028/blikajuca-zelena-na-semaforoch",
    "tg_id": 62,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798627786.0593557,
+   "buffer_id": "6b34e1bf131484acae758172"
   }
  },
  "seen": {
