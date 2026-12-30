@@ -1,5 +1,5 @@
 {
- "offset": 575538662,
+ "offset": 575538664,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -775,7 +775,7 @@
   },
   "motoradar-34497d62": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798645286.350879,
    "link": "https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/",
    "site": "carscoops.com",
@@ -790,11 +790,12 @@
    "doubt": "Check if the description of the simulated manual transmission makes sense in Slovak context.",
    "ai": true,
    "tg_text": "MotoRadar\n\nZnačka pripravuje špeciálnu verziu inšpirovanú historickým modelom 930 Turbo. Vyrábať sa má v obmedzenom počte 1974 kusov. Pod kapotou sa objaví šesťvalcový motor. Zaujímavosťou je nová prevodovka fungujúca s pedálom a kulisou radenia.\n\nPlánuješ si takúto jazdu vyskúšať?\n\nZdroj: carscoops.com\n\n#porsche #auta #novinky #zaujimavosti\n\n🤔 Check if the description of the simulated manual transmission makes sense in Slovak context.\n\n🔎 https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/",
-   "tg_id": 65
+   "tg_id": 65,
+   "tries": 0
   },
   "motoradar-afcc75e9": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "approved",
    "made": 1798646249.6021392,
    "link": "https://www.autozurnal.com/cupra-leon-vz-tcr-499-kusov-inspirovanych-motorsportom",
    "site": "autozurnal.com",
@@ -808,7 +809,8 @@
    "caption": "Vzal by si ho radšej na okresky alebo na okruh?\n\nZdroj: autozurnal.com\n\n#cupra #leon #tcr #auto #tuning",
    "ai": true,
    "tg_text": "MotoRadar\n\nCupra Leon VZ TCR dostala dvojlitrový štvorvalec s výkonom 325 koní a z nuly na stovku zrýchli za 5,3 sekundy. Maximálka dosahuje 270 km/h a predné kolesá krotí uzávierka diferenciálu aj výkonné brzdy Akebono. Prvé kusy dorazia k zákazníkom začiatkom budúceho roka.\n\nVzal by si ho radšej na okresky alebo na okruh?\n\nZdroj: autozurnal.com\n\n#cupra #leon #tcr #auto #tuning\n\n🔎 https://www.autozurnal.com/cupra-leon-vz-tcr-499-kusov-inspirovanych-motorsportom",
-   "tg_id": 66
+   "tg_id": 66,
+   "tries": 0
   }
  },
  "seen": {
