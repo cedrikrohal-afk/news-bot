@@ -775,7 +775,7 @@
   },
   "motoradar-34497d62": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798645286.350879,
    "link": "https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/",
    "site": "carscoops.com",
@@ -791,7 +791,9 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nZnačka pripravuje špeciálnu verziu inšpirovanú historickým modelom 930 Turbo. Vyrábať sa má v obmedzenom počte 1974 kusov. Pod kapotou sa objaví šesťvalcový motor. Zaujímavosťou je nová prevodovka fungujúca s pedálom a kulisou radenia.\n\nPlánuješ si takúto jazdu vyskúšať?\n\nZdroj: carscoops.com\n\n#porsche #auta #novinky #zaujimavosti\n\n🤔 Check if the description of the simulated manual transmission makes sense in Slovak context.\n\n🔎 https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/",
    "tg_id": 65,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798646452.8738463,
+   "buffer_id": "6b352aa9bb0f54f22d5f5669"
   },
   "motoradar-afcc75e9": {
    "page": "motoradar",
