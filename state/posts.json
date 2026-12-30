@@ -1,5 +1,5 @@
 {
- "offset": 575538659,
+ "offset": 575538661,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -705,7 +705,7 @@
   },
   "motoradar-5c349fc3": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798627601.0181012,
    "link": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/",
    "site": "carscoops.com",
@@ -721,11 +721,12 @@
    "credit": "Ilustračné foto: Matti Blume, CC BY-SA 4.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nTesla zaviedla prísne podmienky pre Cybercab. Ak sa ho pokúsiš predať bez súhlasu výrobcu, hrozí ti pokuta 50 000 dolárov alebo plná hodnota z predaja. Tesla si vyhradzuje právo auto kedykoľvek odkúpiť a pri porušení zmluvy ho môže na diaľku deaktivovať. Taktiež vyžaduje prítomnosť majiteľa pri každej jazde.\n\nZaujali by ťa takéto podmienky pri kúpe auta?\n\nZdroj: carscoops.com\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0/deed.en\n\n#tesla #cybercab #autonovinky #elektromobil\n\n🔎 https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/",
-   "tg_id": 61
+   "tg_id": 61,
+   "tries": 0
   },
   "motoradar-1dd01e70": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "approved",
    "made": 1798627622.783173,
    "link": "https://www.autoviny.sk/novinky/2821028/blikajuca-zelena-na-semaforoch",
    "site": "autoviny.sk",
@@ -741,7 +742,8 @@
    "credit": "Ilustračné foto: aismallard, CC BY-SA 3.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nOd 1. januára 2027 sa v Rakúsku zjednocujú a zvyšujú poštové pokuty za dopravné priestupky. Po novom zaplatíš 80 eur, ak vojdeš do križovatky a zostaneš v nej blokovať cestu, hoci si vošiel ešte na zelenú. Prejazd na žltú ťa vyjde na 70 eur a na červenú na 100 eur.\n\nDávaš si v hustej premávke pozor na zablokovanie križovatky?\n\nZdroj: autoviny.sk\n\nIlustračné foto: aismallard, CC BY-SA 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0\n\n#rakusko #pokuty #semafor #vodic\n\n🔎 https://www.autoviny.sk/novinky/2821028/blikajuca-zelena-na-semaforoch",
-   "tg_id": 62
+   "tg_id": 62,
+   "tries": 0
   }
  },
  "seen": {
