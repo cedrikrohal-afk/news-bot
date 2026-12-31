@@ -816,6 +816,60 @@
    "sent_at": 1798646529.0416462,
    "buffer_id": "6b352af62d966fc1e3b0e986",
    "asked": 1798647363.1777802
+  },
+  "motoradar-3d494090": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798713587.9255972,
+   "link": "https://www.auto.cz/s-elektromobilem-na-dovolenou-hyundai-nove-umozni-nabijeni-na-stanicich-tesla-supercharger-163649",
+   "site": "auto.cz",
+   "image": "images/motoradar-3d494090.jpg",
+   "kicker": "Elektromobily",
+   "headline": "Hyundai sprístupní vodičom nabíjačky Tesly",
+   "sub": "V Európe pribudne vyše 20-tisíc staníc Supercharger v rámci služby Charge myHyundai.",
+   "text": "Majitelia elektrických áut značky Hyundai v Európe získavajú prístup k viac ako 20-tisíc rýchlonabíjačkám Tesla Supercharger. Novinka je súčasťou služby Charge myHyundai, ktorá tak rozširuje svoje pokrytie k vyše 1,25 milióna bodov. Všetko vybavíš jednou kartou alebo aplikáciou bez sťahovania ďalších programov.",
+   "ask": "Využil by si sieť Supercharger na dlhšej ceste?",
+   "image2": "images/motoradar-3d494090-2.jpg",
+   "caption": "Využil by si sieť Supercharger na dlhšej ceste?\n\nZdroj: auto.cz\n\nIlustračné foto: Ivan Radic, CC BY 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/2.0\n\n#hyundai #tesla #elektromobily #nabijanie #motoradar",
+   "photo": 133641150,
+   "credit": "Ilustračné foto: Ivan Radic, CC BY 2.0",
+   "ai": false
+  },
+  "motoradar-d6add1c7": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798713900.5625982,
+   "link": "https://www.autoviny.sk/novinky/2820386/auto-docasne-vyradite",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-d6add1c7.jpg",
+   "kicker": "Pravidlá",
+   "headline": "Dočasné odhlásenie auta môže byť ľahšie",
+   "sub": "Ministerstvo vnútra navrhuje zrušiť odovzdávanie oboch technických preukazov pri dočasnom vyradení.",
+   "text": "Ak auto na čas odstavíš v garáži, môžeš ho dočasne vyradiť z evidencie a neplatiť PZP. Dnes pri tom musíš na dopravnom inšpektoráte odovzdať malý aj veľký technický preukaz. Podľa návrhu novely zákona z 21. decembra 2026 by táto povinnosť mohla zmiznúť. Tabuľky s evidenčným číslom ti pritom zostávajú už teraz.",
+   "ask": "Využil by si takúto možnosť napríklad na zimu?",
+   "image2": "images/motoradar-d6add1c7-2.jpg",
+   "caption": "Využil by si takúto možnosť napríklad na zimu?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Micov, CC BY 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/3.0\n\n#motoradar #slovensko #auta #zakony #vodici",
+   "photo": 4324950,
+   "credit": "Ilustračné foto: Micov, CC BY 3.0",
+   "ai": false
+  },
+  "motoradar-9c08d00b": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798714224.405466,
+   "link": "https://www.thesupercarblog.com/porsche-owner-uses-ai-to-create-coolest-anime-inspired-infotainment-system/",
+   "site": "thesupercarblog.com",
+   "image": "images/motoradar-9c08d00b.jpg",
+   "kicker": "Tuning",
+   "headline": "Majiteľ Porsche spravil anime displej",
+   "sub": "Vodič si v Boxsteri z roku 2008 upravil Android rádio pomocou umelej inteligencie Gemini.",
+   "text": "Joel Johnson kúpil Porsche Boxster RS 60 Spyder za 11 000 dolárov a vracia ho do pôvodného stavu. Namiesto bežného rádia však použil Android jednotku s rozhraním v štýle anime Neon Genesis Evangelion. S grafikou mu pomohla umelá inteligencia, ktorej nahral desiatky obrázkov. Cez Bluetooth adaptér systém dokonca číta reálne dáta z auta.",
+   "ask": "Páčil by sa ti takýto displej?",
+   "image2": "images/motoradar-9c08d00b-2.jpg",
+   "caption": "Páčil by sa ti takýto displej?\n\nZdroj: thesupercarblog.com\n\nIlustračné foto: Alexandre Prevot from Nancy, France, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#porsche #boxster #tuning #anime #motoradar",
+   "photo": 179664662,
+   "credit": "Ilustračné foto: Alexandre Prevot from Nancy, France, CC BY-SA 4.0",
+   "ai": false
   }
  },
  "seen": {
@@ -882,7 +936,13 @@
   "43844c4ed29b6109": 1798645172.4225786,
   "34497d6275a7ef7b": 1798645375.433157,
   "56bd73bbe46eae80": 1798645382.2556171,
-  "afcc75e9deacfd1c": 1798646365.5729382
+  "afcc75e9deacfd1c": 1798646365.5729382,
+  "3d494090e398161b": 1798713594.2279584,
+  "498562da92f79d3c": 1798713594.228262,
+  "157047de4eb7ae84": 1798713594.228604,
+  "09be0baad3c47983": 1798713658.9024103,
+  "d6add1c7ea592872": 1798713905.4784799,
+  "9c08d00bb798a134": 1798714228.7108037
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -897,7 +957,7 @@
  },
  "auto": 1798713067.1724212,
  "ai": {
-  "day": "2026-12-30",
-  "used": 693
+  "day": "2026-12-31",
+  "used": 0
  }
 }
