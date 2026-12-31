@@ -928,7 +928,7 @@
   },
   "motoradar-d964252d": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798731770.8206666,
    "link": "https://www.startstop.sk/spravy/elektromobilita/173157/na-europsky-trh-prichadza-kupe-ktoreho-cena-kazdy-den-klesa-o-1-000-eur/",
    "site": "startstop.sk",
@@ -944,7 +944,9 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nEurópsky trh spoznal termín pre prvé predobjednávky tohto športového auta. Záujemcovia ho môžu získať cez nezvyčajný model holandskej aukcie. Montáž prebieha v Taliansku a plánuje sa výroba tisíc kusov.\n\nZvažuješ kúpu tohto čínskeho elektromobilu z Talianska?\n\nZdroj: startstop.sk\n\n#skutocnost #automobily #zaujimavosti #novinky\n\n🤔 Check if the Dutch auction price drop mechanism is active for the European pre-orders.\n\n🔎 https://www.startstop.sk/spravy/elektromobilita/173157/na-europsky-trh-prichadza-kupe-ktoreho-cena-kazdy-den-klesa-o-1-000-eur/",
    "tg_id": 73,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798731990.7123759,
+   "buffer_id": "6b3678cc1ce30ac4b78baab2"
   }
  },
  "seen": {
