@@ -1,5 +1,5 @@
 {
- "offset": 575538667,
+ "offset": 575538668,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -886,7 +886,7 @@
   },
   "motoradar-3afb9b4d": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798731592.7623272,
    "link": "https://carbuzz.com/mercedes-cla-hybrid-4matic-coming-2027/",
    "site": "carbuzz.com",
@@ -902,7 +902,8 @@
    "credit": "Ilustračné foto: © M 93, CC BY-SA 3.0 de",
    "ai": false,
    "tg_text": "MotoRadar\n\nHybridný CLA 220 má v súčasnosti iba pohon predných kolies. Výrobca však oznámil, že v roku 2027 doplní do ponuky aj možnosť 4Matic. Pomôže to najmä vodičom v chladnom počasí a na snehu, kde doterajší predný náhon nemusel stačiť.\n\nUvažuješ v zime o kúpe auta s pohonom všetkých kolies?\n\nZdroj: carbuzz.com\n\nIlustračné foto: © M 93, CC BY-SA 3.0 de, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0/de/deed.en\n\n#mercedes #cla #4matic #hybrid\n\n🔎 https://carbuzz.com/mercedes-cla-hybrid-4matic-coming-2027/",
-   "tg_id": 72
+   "tg_id": 72,
+   "tries": 0
   },
   "motoradar-bb115f69": {
    "page": "motoradar",
