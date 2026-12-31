@@ -1,5 +1,5 @@
 {
- "offset": 575538665,
+ "offset": 575538667,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -842,7 +842,7 @@
   },
   "motoradar-d6add1c7": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798713900.5625982,
    "link": "https://www.autoviny.sk/novinky/2820386/auto-docasne-vyradite",
    "site": "autoviny.sk",
@@ -858,11 +858,12 @@
    "credit": "Ilustračné foto: Micov, CC BY 3.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nAk auto na čas odstavíš v garáži, môžeš ho dočasne vyradiť z evidencie a neplatiť PZP. Dnes pri tom musíš na dopravnom inšpektoráte odovzdať malý aj veľký technický preukaz. Podľa návrhu novely zákona z 21. decembra 2026 by táto povinnosť mohla zmiznúť. Tabuľky s evidenčným číslom ti pritom zostávajú už teraz.\n\nVyužil by si takúto možnosť napríklad na zimu?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Micov, CC BY 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/3.0\n\n#motoradar #slovensko #auta #zakony #vodici\n\n🔎 https://www.autoviny.sk/novinky/2820386/auto-docasne-vyradite",
-   "tg_id": 69
+   "tg_id": 69,
+   "tries": 0
   },
   "motoradar-9c08d00b": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "rejected",
    "made": 1798714224.405466,
    "link": "https://www.thesupercarblog.com/porsche-owner-uses-ai-to-create-coolest-anime-inspired-infotainment-system/",
    "site": "thesupercarblog.com",
@@ -878,7 +879,8 @@
    "credit": "Ilustračné foto: Alexandre Prevot from Nancy, France, CC BY-SA 4.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nJoel Johnson kúpil Porsche Boxster RS 60 Spyder za 11 000 dolárov a vracia ho do pôvodného stavu. Namiesto bežného rádia však použil Android jednotku s rozhraním v štýle anime Neon Genesis Evangelion. S grafikou mu pomohla umelá inteligencia, ktorej nahral desiatky obrázkov. Cez Bluetooth adaptér systém dokonca číta reálne dáta z auta.\n\nPáčil by sa ti takýto displej?\n\nZdroj: thesupercarblog.com\n\nIlustračné foto: Alexandre Prevot from Nancy, France, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#porsche #boxster #tuning #anime #motoradar\n\n🔎 https://www.thesupercarblog.com/porsche-owner-uses-ai-to-create-coolest-anime-inspired-infotainment-system/",
-   "tg_id": 70
+   "tg_id": 70,
+   "tries": 0
   }
  },
  "seen": {
