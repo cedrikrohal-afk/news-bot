@@ -883,6 +883,59 @@
    "tg_text": "MotoRadar\n\nJoel Johnson kúpil Porsche Boxster RS 60 Spyder za 11 000 dolárov a vracia ho do pôvodného stavu. Namiesto bežného rádia však použil Android jednotku s rozhraním v štýle anime Neon Genesis Evangelion. S grafikou mu pomohla umelá inteligencia, ktorej nahral desiatky obrázkov. Cez Bluetooth adaptér systém dokonca číta reálne dáta z auta.\n\nPáčil by sa ti takýto displej?\n\nZdroj: thesupercarblog.com\n\nIlustračné foto: Alexandre Prevot from Nancy, France, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#porsche #boxster #tuning #anime #motoradar\n\n🔎 https://www.thesupercarblog.com/porsche-owner-uses-ai-to-create-coolest-anime-inspired-infotainment-system/",
    "tg_id": 70,
    "tries": 0
+  },
+  "motoradar-3afb9b4d": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798731592.7623272,
+   "link": "https://carbuzz.com/mercedes-cla-hybrid-4matic-coming-2027/",
+   "site": "carbuzz.com",
+   "image": "images/motoradar-3afb9b4d.jpg",
+   "kicker": "Hybridný sedan",
+   "headline": "Mercedes CLA hybrid dostane pohon 4Matic",
+   "sub": "Mercedes-Benz doplní verziu s pohonom všetkých kolies v roku 2027.",
+   "text": "Hybridný CLA 220 má v súčasnosti iba pohon predných kolies. Výrobca však oznámil, že v roku 2027 doplní do ponuky aj možnosť 4Matic. Pomôže to najmä vodičom v chladnom počasí a na snehu, kde doterajší predný náhon nemusel stačiť.",
+   "ask": "Uvažuješ v zime o kúpe auta s pohonom všetkých kolies?",
+   "image2": "images/motoradar-3afb9b4d-2.jpg",
+   "caption": "Uvažuješ v zime o kúpe auta s pohonom všetkých kolies?\n\nZdroj: carbuzz.com\n\nIlustračné foto: © M 93, CC BY-SA 3.0 de, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0/de/deed.en\n\n#mercedes #cla #4matic #hybrid",
+   "photo": 191816923,
+   "credit": "Ilustračné foto: © M 93, CC BY-SA 3.0 de",
+   "ai": false
+  },
+  "motoradar-bb115f69": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798731603.3136442,
+   "link": "https://www.startstop.sk/spravy/news/173159/kedysi-lacne-auto-pre-obycajnych-ludi-sa-vracia-s-motorom-z-punta-a-svetlou-vyskou-40-cm/",
+   "site": "startstop.sk",
+   "image": "images/motoradar-bb115f69.jpg",
+   "kicker": "Bláznivá stavba",
+   "headline": "Taliani vyrobia sériu restomodu P4ND4",
+   "sub": "Dielňa schválila výrobu desiatich kusov upravenej ikonickej Pandy 4x4.",
+   "text": "Dielňa Inglourious Basterds Cycles potvrdila limitovanú sériu restomodu P4ND4. Legendárnu hranatú Pandu z osemdesiatych rokov prerobí na terénny špeciál s ručne tvarovanou karosériou a svetlou výškou 40 centimetrov. Postavia iba približne desať kusov a cena začína na sume 60 000 eur.",
+   "ask": "Páči sa ti takýto nápad?",
+   "image2": "images/motoradar-bb115f69-2.jpg",
+   "caption": "Páči sa ti takýto nápad?\n\nZdroj: startstop.sk\n\nIlustračné foto: Dennis Elzinga, CC BY 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/2.0\n\n#fiat #panda #restomod #tuning",
+   "photo": 38638150,
+   "credit": "Ilustračné foto: Dennis Elzinga, CC BY 2.0",
+   "ai": false
+  },
+  "motoradar-d964252d": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798731770.8206666,
+   "link": "https://www.startstop.sk/spravy/elektromobilita/173157/na-europsky-trh-prichadza-kupe-ktoreho-cena-kazdy-den-klesa-o-1-000-eur/",
+   "site": "startstop.sk",
+   "image": "images/motoradar-d964252d.jpg",
+   "kicker": "Elektromobily",
+   "headline": "Predobjednávky na kupé SC01 v Európe",
+   "sub": "Elektrické športové kupé láka na výkon 435 koní a nízku hmotnosť len 1 365 kilogramov.",
+   "text": "Európsky trh spoznal termín pre prvé predobjednávky tohto športového auta. Záujemcovia ho môžu získať cez nezvyčajný model holandskej aukcie. Montáž prebieha v Taliansku a plánuje sa výroba tisíc kusov.",
+   "ask": "Zvažuješ kúpu tohto čínskeho elektromobilu z Talianska?",
+   "image2": "images/motoradar-d964252d-2.jpg",
+   "caption": "Zvažuješ kúpu tohto čínskeho elektromobilu z Talianska?\n\nZdroj: startstop.sk\n\n#skutocnost #automobily #zaujimavosti #novinky",
+   "doubt": "Check if the Dutch auction price drop mechanism is active for the European pre-orders.",
+   "ai": true
   }
  },
  "seen": {
@@ -955,7 +1008,16 @@
   "157047de4eb7ae84": 1798713594.228604,
   "09be0baad3c47983": 1798713658.9024103,
   "d6add1c7ea592872": 1798713905.4784799,
-  "9c08d00bb798a134": 1798714228.7108037
+  "9c08d00bb798a134": 1798714228.7108037,
+  "fd4d5a6140cb46e8": 1798731123.196906,
+  "3afb9b4d4f7e35dd": 1798731603.1340585,
+  "bb115f697ee05764": 1798731641.4517992,
+  "3fc4ec4f4abf73bb": 1798731654.919901,
+  "377948cccab02c09": 1798731664.491724,
+  "4c52d3b7b23b5e9b": 1798731677.6650136,
+  "2789bdc23cf7ce76": 1798731693.5157883,
+  "cb7280c8a3482c76": 1798731704.6372216,
+  "d964252d2d8e18dc": 1798731859.9331985
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -971,6 +1033,6 @@
  "auto": 1798731066.7477903,
  "ai": {
   "day": "2026-12-31",
-  "used": 0
+  "used": 77
  }
 }
