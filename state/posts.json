@@ -1,5 +1,5 @@
 {
- "offset": 575538664,
+ "offset": 575538665,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -819,7 +819,7 @@
   },
   "motoradar-3d494090": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798713587.9255972,
    "link": "https://www.auto.cz/s-elektromobilem-na-dovolenou-hyundai-nove-umozni-nabijeni-na-stanicich-tesla-supercharger-163649",
    "site": "auto.cz",
@@ -835,7 +835,8 @@
    "credit": "Ilustračné foto: Ivan Radic, CC BY 2.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nMajitelia elektrických áut značky Hyundai v Európe získavajú prístup k viac ako 20-tisíc rýchlonabíjačkám Tesla Supercharger. Novinka je súčasťou služby Charge myHyundai, ktorá tak rozširuje svoje pokrytie k vyše 1,25 milióna bodov. Všetko vybavíš jednou kartou alebo aplikáciou bez sťahovania ďalších programov.\n\nVyužil by si sieť Supercharger na dlhšej ceste?\n\nZdroj: auto.cz\n\nIlustračné foto: Ivan Radic, CC BY 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/2.0\n\n#hyundai #tesla #elektromobily #nabijanie #motoradar\n\n🔎 https://www.auto.cz/s-elektromobilem-na-dovolenou-hyundai-nove-umozni-nabijeni-na-stanicich-tesla-supercharger-163649",
-   "tg_id": 68
+   "tg_id": 68,
+   "tries": 0
   },
   "motoradar-d6add1c7": {
    "page": "motoradar",
