@@ -842,7 +842,7 @@
   },
   "motoradar-d6add1c7": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798713900.5625982,
    "link": "https://www.autoviny.sk/novinky/2820386/auto-docasne-vyradite",
    "site": "autoviny.sk",
@@ -859,7 +859,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nAk auto na čas odstavíš v garáži, môžeš ho dočasne vyradiť z evidencie a neplatiť PZP. Dnes pri tom musíš na dopravnom inšpektoráte odovzdať malý aj veľký technický preukaz. Podľa návrhu novely zákona z 21. decembra 2026 by táto povinnosť mohla zmiznúť. Tabuľky s evidenčným číslom ti pritom zostávajú už teraz.\n\nVyužil by si takúto možnosť napríklad na zimu?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Micov, CC BY 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by/3.0\n\n#motoradar #slovensko #auta #zakony #vodici\n\n🔎 https://www.autoviny.sk/novinky/2820386/auto-docasne-vyradite",
    "tg_id": 69,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798714313.1853745,
+   "buffer_id": "6b3633bf066df54c820385b1"
   },
   "motoradar-9c08d00b": {
    "page": "motoradar",
