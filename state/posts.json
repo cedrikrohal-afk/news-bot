@@ -947,6 +947,62 @@
    "tries": 0,
    "sent_at": 1798731990.7123759,
    "buffer_id": "6b3678cc1ce30ac4b78baab2"
+  },
+  "motoradar-6ac5a055": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798800119.5348423,
+   "link": "https://www.autoviny.sk/novinky/2821228/zmeny-vodicov-2027-stk-slovensko",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-6ac5a055.jpg",
+   "kicker": "Dopravné novinky",
+   "headline": "Slovensko mení pravidlá pre STK a autoškoly",
+   "sub": "V roku 2027 nadobúdajú účinnosť aj nové pravidlá mýta a na taxikárov čakajú teoretické skúšky.",
+   "text": "Štát od roku 2027 posiela pripomienky ku koncu STK cez SMS alebo e-mail. Pokuta 165 eur za zmeškanie však zostáva. V mýte preberá správu NDS a dopravcovia potrebujú nové palubné jednotky. Žiakov v autoškolách navyše od septembra čaká teória ešte pred praktickým výcvikom.",
+   "ask": "Zvládneš teóriu na prvýkrát?",
+   "image2": "images/motoradar-6ac5a055-2.jpg",
+   "caption": "Zvládneš teóriu na prvýkrát?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Vanna 0885599228, CC BY-SA 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0\n\n#stk #autoskola #vodicskypreukaz #slovensko",
+   "ai": false,
+   "photo": 53241748,
+   "credit": "Ilustračné foto: Vanna 0885599228, CC BY-SA 3.0"
+  },
+  "motoradar-93d2bca8": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798800174.4772882,
+   "link": "https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-93d2bca8.jpg",
+   "kicker": "Aukčný rekord",
+   "headline": "Slantnose Porsche vydražili za 1,67 mil. $",
+   "sub": "Bývalé auto hviezdy seriálu Priatelia zarobilo majiteľovi výrazne viac až na druhej aukcii.",
+   "text": "Vzácne Porsche 911 Turbo z roku 1984 vlastnil herec Matt LeBlanc. V auguste ponuka 650 000 dolárov majiteľovi nestačila, no o štyri mesiace neskôr ho v online aukcii predal za takmer 1,67 milióna dolárov. Výnimočný kúsok má najazdených menej ako 1 600 km.",
+   "ask": "Dala by sa podľa teba dať taká suma za auto?",
+   "image2": "images/motoradar-93d2bca8-2.jpg",
+   "caption": "Dala by sa podľa teba dať taká suma za auto?\n\nZdroj: carscoops.com\n\nIlustračné foto: Alexandre Prévot from Nancy, France, CC BY-SA 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/2.0\n\n#porsche #porsche911 #mattleblanc #aukcia",
+   "check": [
+    "1,67"
+   ],
+   "photo": 29932862,
+   "credit": "Ilustračné foto: Alexandre Prévot from Nancy, France, CC BY-SA 2.0",
+   "ai": false
+  },
+  "motoradar-a81073ec": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798800631.7821674,
+   "link": "https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-a81073ec.jpg",
+   "kicker": "tuning",
+   "headline": "Suzuki Twin dostal bodykit ako Nissan GT-R",
+   "sub": "Japonský úpravca ukázal miniatúrnu verziu legendárneho auta pre autosalón v Tokiju.",
+   "text": "Úprava mení vzhľad malého auta na športovú legendu. Súprava dielcov stojí v prepočte tisíce eur.",
+   "ask": "Chcel by si takéto auto do mesta?",
+   "image2": "images/motoradar-a81073ec-2.jpg",
+   "caption": "Chcel by si takéto auto do mesta?\n\nZdroj: carscoops.com\n\n#tuning #suzukitwin #nissangtr #autosalon #zaujimavosti",
+   "doubt": "Check if the price conversion to euros is needed or if yen is enough.",
+   "ai": true
   }
  },
  "seen": {
@@ -1028,7 +1084,12 @@
   "4c52d3b7b23b5e9b": 1798731677.6650136,
   "2789bdc23cf7ce76": 1798731693.5157883,
   "cb7280c8a3482c76": 1798731704.6372216,
-  "d964252d2d8e18dc": 1798731859.9331985
+  "d964252d2d8e18dc": 1798731859.9331985,
+  "e357beaccd1b56fd": 1798799609.3853376,
+  "6ac5a055e82b6f0f": 1798800174.2692168,
+  "93d2bca8f3ab3068": 1798800200.265772,
+  "aaf6229291080e0f": 1798800456.3837035,
+  "a81073ec30a97860": 1798800691.9101672
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -1043,7 +1104,7 @@
  },
  "auto": 1798799467.071393,
  "ai": {
-  "day": "2026-12-31",
-  "used": 77
+  "day": "2027-01-01",
+  "used": 539
  }
 }
