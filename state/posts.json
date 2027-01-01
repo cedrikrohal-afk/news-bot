@@ -1,5 +1,5 @@
 {
- "offset": 575538672,
+ "offset": 575538673,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -1019,7 +1019,7 @@
   },
   "motoradar-5204b165": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798817909.2595603,
    "link": "https://www.autoviny.sk/novinky/2821215/novy-vodicak-plati-len-2-roky",
    "site": "autoviny.sk",
@@ -1035,7 +1035,8 @@
    "credit": "Ilustračné foto: WrS.tm.pl, Public domain",
    "ai": false,
    "tg_text": "MotoRadar\n\nŠvédsko pripravuje vodičák skupiny B1 pre 15-ročných, ak to schváli Európska komisia. Autá budú mať limit 45 km/h a hmotnosť do 2 500 kilogramov. Po dvoch rokoch a získaní klasického vodičáku v osemnástich však mladých čaká ďalšia dvojročná skúšobná doba. Jedno vážne prekročenie rýchlosti ich tak pošle späť na skúšky do autoškoly.\n\nPrijal by si podobné pravidlá aj u nás?\n\nZdroj: autoviny.sk\n\nIlustračné foto: WrS.tm.pl, Public domain, Wikimedia Commons, orezané\n\n#vodicak #svedsko #autoskola #mladivodici #pravidla\n\n🔎 https://www.autoviny.sk/novinky/2821215/novy-vodicak-plati-len-2-roky",
-   "tg_id": 79
+   "tg_id": 79,
+   "tries": 0
   },
   "motoradar-336d8d63": {
    "page": "motoradar",
