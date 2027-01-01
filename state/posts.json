@@ -1016,6 +1016,58 @@
    "tg_text": "MotoRadar\n\nÚprava mení vzhľad malého auta na športovú legendu. Súprava dielcov stojí v prepočte tisíce eur.\n\nChcel by si takéto auto do mesta?\n\nZdroj: carscoops.com\n\n#tuning #suzukitwin #nissangtr #autosalon #zaujimavosti\n\n🤔 Check if the price conversion to euros is needed or if yen is enough.\n\n🔎 https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon/",
    "tg_id": 77,
    "tries": 0
+  },
+  "motoradar-5204b165": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798817909.2595603,
+   "link": "https://www.autoviny.sk/novinky/2821215/novy-vodicak-plati-len-2-roky",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-5204b165.jpg",
+   "kicker": "Pravidlá",
+   "headline": "Švédsko sprísňuje vodičák pre mladých",
+   "sub": "Nový vodičák B1 pre tínedžerov prinesie dokopy štyri roky skúšobnej doby.",
+   "text": "Švédsko pripravuje vodičák skupiny B1 pre 15-ročných, ak to schváli Európska komisia. Autá budú mať limit 45 km/h a hmotnosť do 2 500 kilogramov. Po dvoch rokoch a získaní klasického vodičáku v osemnástich však mladých čaká ďalšia dvojročná skúšobná doba. Jedno vážne prekročenie rýchlosti ich tak pošle späť na skúšky do autoškoly.",
+   "ask": "Prijal by si podobné pravidlá aj u nás?",
+   "image2": "images/motoradar-5204b165-2.jpg",
+   "caption": "Prijal by si podobné pravidlá aj u nás?\n\nZdroj: autoviny.sk\n\nIlustračné foto: WrS.tm.pl, Public domain, Wikimedia Commons, orezané\n\n#vodicak #svedsko #autoskola #mladivodici #pravidla",
+   "photo": 113792150,
+   "credit": "Ilustračné foto: WrS.tm.pl, Public domain",
+   "ai": false
+  },
+  "motoradar-336d8d63": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798817924.4291735,
+   "link": "https://carbuzz.com/tesla-electric-handle-investigation-escalates/",
+   "site": "carbuzz.com",
+   "image": "images/motoradar-336d8d63.jpg",
+   "kicker": "Bezpečnosť",
+   "headline": "Kľučky Tesly vyšetrujú v USA pre poruchy",
+   "sub": "Úrady preverujú vyše 3,7 milióna áut pre zlyhávanie elektronických kľučiek pri vybití batérie.",
+   "text": "Americký úrad NHTSA rozšíril vyšetrovanie elektronických kľučiek na takmer všetky modely značky Tesla. Ak klesne napätie v 12-voltovej batérii, kľučky prestanú fungovať a ľudia ostanú uväznení vnútri. Úrady evidujú 29 takýchto sťažností, pričom rodičia museli rozbíjať okná, aby dostali deti von. Prípad môže skončiť jednou z najväčších zvolávacích akcií v USA.",
+   "ask": "Veríš elektronickým kľučkám v autách?",
+   "image2": "images/motoradar-336d8d63-2.jpg",
+   "caption": "Veríš elektronickým kľučkám v autách?\n\nZdroj: carbuzz.com\n\nIlustračné foto: Morten Haagensen, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#tesla #bezpecnost #usa #elektromobil #auta",
+   "photo": 34448927,
+   "credit": "Ilustračné foto: Morten Haagensen, CC BY-SA 4.0",
+   "ai": false
+  },
+  "motoradar-44c6a277": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798818173.358785,
+   "link": "https://carbuzz.com/toms-carbon-fiber-supra-mystery-sporst-car-december-2026/",
+   "site": "carbuzz.com",
+   "image": "images/motoradar-44c6a277.jpg",
+   "kicker": "Tuning",
+   "headline": "Tom's ukáže v Tokiu sedem upravených Toyot",
+   "sub": "Medzi nimi bude karbónová Supra z deväťdesiatych rokov aj záhadné široké kupé pod plachtou.",
+   "text": "Japonský úpravca Tom's prinesie na Tokyo Auto Salon sedem upravených áut. Hlavnou hviezdou je štvrtá generácia Supry s karbónovou karosériou, ktorá odkazuje na verziu z deväťdesiatych rokov. Okrem nej ukáže aj modely GR Supra, GR Yaris, MR-2 a terénne FJ Cruiser či Hilux. V strede stánku však stojí ešte jedno zakryté kupé s obrovským krídlom.",
+   "ask": "Ktorý z týchto projektov ťa láka najviac?",
+   "image2": "images/motoradar-44c6a277-2.jpg",
+   "caption": "Ktorý z týchto projektov ťa láka najviac?\n\nZdroj: carbuzz.com\n\n#tuning #toyota #tokyoautosalon #supra #motoradar",
+   "ai": true
   }
  },
  "seen": {
@@ -1102,7 +1154,12 @@
   "6ac5a055e82b6f0f": 1798800174.2692168,
   "93d2bca8f3ab3068": 1798800200.265772,
   "aaf6229291080e0f": 1798800456.3837035,
-  "a81073ec30a97860": 1798800691.9101672
+  "a81073ec30a97860": 1798800691.9101672,
+  "f21cf059272a3527": 1798817670.453514,
+  "5204b165024e9149": 1798817924.1547928,
+  "336d8d6306602c7b": 1798817939.2477648,
+  "f3488d8dd76221ca": 1798817951.1407325,
+  "44c6a27759992b34": 1798818253.247118
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -1118,6 +1175,6 @@
  "auto": 1798817474.5757453,
  "ai": {
   "day": "2027-01-01",
-  "used": 539
+  "used": 616
  }
 }
