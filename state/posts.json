@@ -964,7 +964,9 @@
    "caption": "Zvládneš teóriu na prvýkrát?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Vanna 0885599228, CC BY-SA 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0\n\n#stk #autoskola #vodicskypreukaz #slovensko",
    "ai": false,
    "photo": 53241748,
-   "credit": "Ilustračné foto: Vanna 0885599228, CC BY-SA 3.0"
+   "credit": "Ilustračné foto: Vanna 0885599228, CC BY-SA 3.0",
+   "tg_text": "MotoRadar\n\nŠtát od roku 2027 posiela pripomienky ku koncu STK cez SMS alebo e-mail. Pokuta 165 eur za zmeškanie však zostáva. V mýte preberá správu NDS a dopravcovia potrebujú nové palubné jednotky. Žiakov v autoškolách navyše od septembra čaká teória ešte pred praktickým výcvikom.\n\nZvládneš teóriu na prvýkrát?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Vanna 0885599228, CC BY-SA 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0\n\n#stk #autoskola #vodicskypreukaz #slovensko\n\n🔎 https://www.autoviny.sk/novinky/2821228/zmeny-vodicov-2027-stk-slovensko",
+   "tg_id": 75
   },
   "motoradar-93d2bca8": {
    "page": "motoradar",
@@ -985,7 +987,9 @@
    ],
    "photo": 29932862,
    "credit": "Ilustračné foto: Alexandre Prévot from Nancy, France, CC BY-SA 2.0",
-   "ai": false
+   "ai": false,
+   "tg_text": "MotoRadar\n\nVzácne Porsche 911 Turbo z roku 1984 vlastnil herec Matt LeBlanc. V auguste ponuka 650 000 dolárov majiteľovi nestačila, no o štyri mesiace neskôr ho v online aukcii predal za takmer 1,67 milióna dolárov. Výnimočný kúsok má najazdených menej ako 1 600 km.\n\nDala by sa podľa teba dať taká suma za auto?\n\nZdroj: carscoops.com\n\nIlustračné foto: Alexandre Prévot from Nancy, France, CC BY-SA 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/2.0\n\n#porsche #porsche911 #mattleblanc #aukcia\n\n⚠️ Not in the article, check: 1,67\n\n🔎 https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million/",
+   "tg_id": 76
   },
   "motoradar-a81073ec": {
    "page": "motoradar",
@@ -1002,7 +1006,9 @@
    "image2": "images/motoradar-a81073ec-2.jpg",
    "caption": "Chcel by si takéto auto do mesta?\n\nZdroj: carscoops.com\n\n#tuning #suzukitwin #nissangtr #autosalon #zaujimavosti",
    "doubt": "Check if the price conversion to euros is needed or if yen is enough.",
-   "ai": true
+   "ai": true,
+   "tg_text": "MotoRadar\n\nÚprava mení vzhľad malého auta na športovú legendu. Súprava dielcov stojí v prepočte tisíce eur.\n\nChcel by si takéto auto do mesta?\n\nZdroj: carscoops.com\n\n#tuning #suzukitwin #nissangtr #autosalon #zaujimavosti\n\n🤔 Check if the price conversion to euros is needed or if yen is enough.\n\n🔎 https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon/",
+   "tg_id": 77
   }
  },
  "seen": {
