@@ -1,5 +1,5 @@
 {
- "offset": 575538673,
+ "offset": 575538674,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -1042,7 +1042,7 @@
   },
   "motoradar-336d8d63": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798817924.4291735,
    "link": "https://carbuzz.com/tesla-electric-handle-investigation-escalates/",
    "site": "carbuzz.com",
@@ -1058,7 +1058,8 @@
    "credit": "Ilustračné foto: Morten Haagensen, CC BY-SA 4.0",
    "ai": false,
    "tg_text": "MotoRadar\n\nAmerický úrad NHTSA rozšíril vyšetrovanie elektronických kľučiek na takmer všetky modely značky Tesla. Ak klesne napätie v 12-voltovej batérii, kľučky prestanú fungovať a ľudia ostanú uväznení vnútri. Úrady evidujú 29 takýchto sťažností, pričom rodičia museli rozbíjať okná, aby dostali deti von. Prípad môže skončiť jednou z najväčších zvolávacích akcií v USA.\n\nVeríš elektronickým kľučkám v autách?\n\nZdroj: carbuzz.com\n\nIlustračné foto: Morten Haagensen, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#tesla #bezpecnost #usa #elektromobil #auta\n\n🔎 https://carbuzz.com/tesla-electric-handle-investigation-escalates/",
-   "tg_id": 80
+   "tg_id": 80,
+   "tries": 0
   },
   "motoradar-44c6a277": {
    "page": "motoradar",
