@@ -970,7 +970,7 @@
   },
   "motoradar-93d2bca8": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798800174.4772882,
    "link": "https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million/",
    "site": "carscoops.com",
@@ -990,7 +990,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nVzácne Porsche 911 Turbo z roku 1984 vlastnil herec Matt LeBlanc. V auguste ponuka 650 000 dolárov majiteľovi nestačila, no o štyri mesiace neskôr ho v online aukcii predal za takmer 1,67 milióna dolárov. Výnimočný kúsok má najazdených menej ako 1 600 km.\n\nDala by sa podľa teba dať taká suma za auto?\n\nZdroj: carscoops.com\n\nIlustračné foto: Alexandre Prévot from Nancy, France, CC BY-SA 2.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/2.0\n\n#porsche #porsche911 #mattleblanc #aukcia\n\n⚠️ Not in the article, check: 1,67\n\n🔎 https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million/",
    "tg_id": 76,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798800886.3885558,
+   "buffer_id": "6b3785ec5871fb99d55c102c"
   },
   "motoradar-a81073ec": {
    "page": "motoradar",
