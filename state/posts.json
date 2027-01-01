@@ -950,7 +950,7 @@
   },
   "motoradar-6ac5a055": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798800119.5348423,
    "link": "https://www.autoviny.sk/novinky/2821228/zmeny-vodicov-2027-stk-slovensko",
    "site": "autoviny.sk",
@@ -967,7 +967,9 @@
    "credit": "Ilustračné foto: Vanna 0885599228, CC BY-SA 3.0",
    "tg_text": "MotoRadar\n\nŠtát od roku 2027 posiela pripomienky ku koncu STK cez SMS alebo e-mail. Pokuta 165 eur za zmeškanie však zostáva. V mýte preberá správu NDS a dopravcovia potrebujú nové palubné jednotky. Žiakov v autoškolách navyše od septembra čaká teória ešte pred praktickým výcvikom.\n\nZvládneš teóriu na prvýkrát?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Vanna 0885599228, CC BY-SA 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0\n\n#stk #autoskola #vodicskypreukaz #slovensko\n\n🔎 https://www.autoviny.sk/novinky/2821228/zmeny-vodicov-2027-stk-slovensko",
    "tg_id": 75,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798800932.7936888,
+   "buffer_id": "6b37861a5871fb99d55c21bf"
   },
   "motoradar-93d2bca8": {
    "page": "motoradar",
