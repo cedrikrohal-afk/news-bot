@@ -1,5 +1,5 @@
 {
- "offset": 575538670,
+ "offset": 575538672,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -950,7 +950,7 @@
   },
   "motoradar-6ac5a055": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798800119.5348423,
    "link": "https://www.autoviny.sk/novinky/2821228/zmeny-vodicov-2027-stk-slovensko",
    "site": "autoviny.sk",
@@ -966,7 +966,8 @@
    "photo": 53241748,
    "credit": "Ilustračné foto: Vanna 0885599228, CC BY-SA 3.0",
    "tg_text": "MotoRadar\n\nŠtát od roku 2027 posiela pripomienky ku koncu STK cez SMS alebo e-mail. Pokuta 165 eur za zmeškanie však zostáva. V mýte preberá správu NDS a dopravcovia potrebujú nové palubné jednotky. Žiakov v autoškolách navyše od septembra čaká teória ešte pred praktickým výcvikom.\n\nZvládneš teóriu na prvýkrát?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Vanna 0885599228, CC BY-SA 3.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/3.0\n\n#stk #autoskola #vodicskypreukaz #slovensko\n\n🔎 https://www.autoviny.sk/novinky/2821228/zmeny-vodicov-2027-stk-slovensko",
-   "tg_id": 75
+   "tg_id": 75,
+   "tries": 0
   },
   "motoradar-93d2bca8": {
    "page": "motoradar",
@@ -996,7 +997,7 @@
   },
   "motoradar-a81073ec": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "rejected",
    "made": 1798800631.7821674,
    "link": "https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon/",
    "site": "carscoops.com",
@@ -1011,7 +1012,8 @@
    "doubt": "Check if the price conversion to euros is needed or if yen is enough.",
    "ai": true,
    "tg_text": "MotoRadar\n\nÚprava mení vzhľad malého auta na športovú legendu. Súprava dielcov stojí v prepočte tisíce eur.\n\nChcel by si takéto auto do mesta?\n\nZdroj: carscoops.com\n\n#tuning #suzukitwin #nissangtr #autosalon #zaujimavosti\n\n🤔 Check if the price conversion to euros is needed or if yen is enough.\n\n🔎 https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon/",
-   "tg_id": 77
+   "tg_id": 77,
+   "tries": 0
   }
  },
  "seen": {
