@@ -1127,7 +1127,7 @@
   },
   "motoradar-88c33d77": {
    "page": "motoradar",
-   "status": "sending",
+   "status": "published",
    "made": 1798886925.931094,
    "link": "https://www.thesupercarblog.com/rare-bmw-m1-owned-by-pink-floyd-co-founder-roger-waters-goes-on-sale/",
    "site": "thesupercarblog.com",
@@ -1146,7 +1146,8 @@
    "tg_id": 85,
    "tries": 0,
    "sent_at": 1798887657.207516,
-   "buffer_id": "6b38d8de6f411e80c7011c4b"
+   "buffer_id": "6b38d8de6f411e80c7011c4b",
+   "asked": 1798887868.5973384
   }
  },
  "seen": {
