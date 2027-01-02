@@ -1106,7 +1106,7 @@
   },
   "motoradar-25ed16fe": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798886330.481207,
    "link": "https://www.startstop.sk/spravy/news/173221/adac-vyhlasil-najlepsie-auto-roka-2026-je-to-kombi-z-bratislavy/",
    "site": "startstop.sk",
@@ -1121,7 +1121,9 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nNemecký autoklub ADAC preveril v testoch za rok 2026 celkovo 101 áut, z toho vyše polovicu tvorili elektromobily. Napriek tomu vyhralo dieselové kombi so známkou 1,7, najmä vďaka priestoru, dojazdu a vyváženosti. Na delenom druhom mieste skončila aj bratislavská Škoda Superb Combi iV.\n\nPrekvapil ťa triumf nafty nad elektromobilmi?\n\nZdroj: startstop.sk\n\n#adac #passat #volkswagen #bratislava #auta\n\n🔎 https://www.startstop.sk/spravy/news/173221/adac-vyhlasil-najlepsie-auto-roka-2026-je-to-kombi-z-bratislavy/",
    "tg_id": 84,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798887807.1350033,
+   "buffer_id": "6b38d9745491fab350ab9340"
   },
   "motoradar-88c33d77": {
    "page": "motoradar",
