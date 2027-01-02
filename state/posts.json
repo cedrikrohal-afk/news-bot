@@ -1,5 +1,5 @@
 {
- "offset": 575538675,
+ "offset": 575538677,
  "posts": {
   "motoradar-b218170a": {
    "page": "motoradar",
@@ -1083,7 +1083,7 @@
   },
   "motoradar-532ab4ee": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "publishing",
    "made": 1798886315.2281103,
    "link": "https://www.autoviny.sk/novinky/2820883/dialnicu-d1-rozsiria-na-8-pruhov",
    "site": "autoviny.sk",
@@ -1099,11 +1099,12 @@
    "credit": "Ilustračné foto: Seighean ( talk ), Public domain",
    "ai": false,
    "tg_text": "MotoRadar\n\nDruhá etapa rozšírenia diaľnice D1 na osem pruhov má trvať do júna 2030. Vodiči sa musia pripraviť na obmedzenia, keďže práce pôjdu za plnej premávky. V projektových údajoch sa spomína návrhová rýchlosť 120 km/h, no o finálnom limite po dokončení sa ešte nerozhodlo.\n\nJazdíš tadiaľto často?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Seighean ( talk ), Public domain, Wikimedia Commons, orezané\n\n#dialnica #d1 #doprava #slovensko #senec\n\n🔎 https://www.autoviny.sk/novinky/2820883/dialnicu-d1-rozsiria-na-8-pruhov",
-   "tg_id": 83
+   "tg_id": 83,
+   "tries": 0
   },
   "motoradar-25ed16fe": {
    "page": "motoradar",
-   "status": "draft",
+   "status": "approved",
    "made": 1798886330.481207,
    "link": "https://www.startstop.sk/spravy/news/173221/adac-vyhlasil-najlepsie-auto-roka-2026-je-to-kombi-z-bratislavy/",
    "site": "startstop.sk",
@@ -1117,7 +1118,8 @@
    "caption": "Prekvapil ťa triumf nafty nad elektromobilmi?\n\nZdroj: startstop.sk\n\n#adac #passat #volkswagen #bratislava #auta",
    "ai": true,
    "tg_text": "MotoRadar\n\nNemecký autoklub ADAC preveril v testoch za rok 2026 celkovo 101 áut, z toho vyše polovicu tvorili elektromobily. Napriek tomu vyhralo dieselové kombi so známkou 1,7, najmä vďaka priestoru, dojazdu a vyváženosti. Na delenom druhom mieste skončila aj bratislavská Škoda Superb Combi iV.\n\nPrekvapil ťa triumf nafty nad elektromobilmi?\n\nZdroj: startstop.sk\n\n#adac #passat #volkswagen #bratislava #auta\n\n🔎 https://www.startstop.sk/spravy/news/173221/adac-vyhlasil-najlepsie-auto-roka-2026-je-to-kombi-z-bratislavy/",
-   "tg_id": 84
+   "tg_id": 84,
+   "tries": 0
   },
   "motoradar-88c33d77": {
    "page": "motoradar",
