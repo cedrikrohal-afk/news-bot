@@ -1107,7 +1107,7 @@
   },
   "motoradar-25ed16fe": {
    "page": "motoradar",
-   "status": "sending",
+   "status": "published",
    "made": 1798886330.481207,
    "link": "https://www.startstop.sk/spravy/news/173221/adac-vyhlasil-najlepsie-auto-roka-2026-je-to-kombi-z-bratislavy/",
    "site": "startstop.sk",
@@ -1125,7 +1125,7 @@
    "tries": 0,
    "sent_at": 1798887807.1350033,
    "buffer_id": "6b38d9745491fab350ab9340",
-   "asked": 1798887887.3792634
+   "asked": 1798888563.7587729
   },
   "motoradar-88c33d77": {
    "page": "motoradar",
