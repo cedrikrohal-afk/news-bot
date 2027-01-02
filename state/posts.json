@@ -1080,6 +1080,58 @@
    "ai": true,
    "tg_text": "MotoRadar\n\nJaponský úpravca Tom's prinesie na Tokyo Auto Salon sedem upravených áut. Hlavnou hviezdou je štvrtá generácia Supry s karbónovou karosériou, ktorá odkazuje na verziu z deväťdesiatych rokov. Okrem nej ukáže aj modely GR Supra, GR Yaris, MR-2 a terénne FJ Cruiser či Hilux. V strede stánku však stojí ešte jedno zakryté kupé s obrovským krídlom.\n\nKtorý z týchto projektov ťa láka najviac?\n\nZdroj: carbuzz.com\n\n#tuning #toyota #tokyoautosalon #supra #motoradar\n\n🔎 https://carbuzz.com/toms-carbon-fiber-supra-mystery-sporst-car-december-2026/",
    "tg_id": 81
+  },
+  "motoradar-532ab4ee": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798886315.2281103,
+   "link": "https://www.autoviny.sk/novinky/2820883/dialnicu-d1-rozsiria-na-8-pruhov",
+   "site": "autoviny.sk",
+   "image": "images/motoradar-532ab4ee.jpg",
+   "kicker": "Doprava",
+   "headline": "Poznáme plán rozšírenia D1 po Senec",
+   "sub": "Stavba 10,6-kilometrovej časti od Triblaviny sa má začať v júni 2027 a stáť 234 miliónov eur.",
+   "text": "Druhá etapa rozšírenia diaľnice D1 na osem pruhov má trvať do júna 2030. Vodiči sa musia pripraviť na obmedzenia, keďže práce pôjdu za plnej premávky. V projektových údajoch sa spomína návrhová rýchlosť 120 km/h, no o finálnom limite po dokončení sa ešte nerozhodlo.",
+   "ask": "Jazdíš tadiaľto často?",
+   "image2": "images/motoradar-532ab4ee-2.jpg",
+   "caption": "Jazdíš tadiaľto často?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Seighean ( talk ), Public domain, Wikimedia Commons, orezané\n\n#dialnica #d1 #doprava #slovensko #senec",
+   "photo": 47680594,
+   "credit": "Ilustračné foto: Seighean ( talk ), Public domain",
+   "ai": false
+  },
+  "motoradar-25ed16fe": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798886330.481207,
+   "link": "https://www.startstop.sk/spravy/news/173221/adac-vyhlasil-najlepsie-auto-roka-2026-je-to-kombi-z-bratislavy/",
+   "site": "startstop.sk",
+   "image": "images/motoradar-25ed16fe.jpg",
+   "kicker": "Testy áut",
+   "headline": "ADAC vyhlásil najlepšie auto roka 2026",
+   "sub": "Testy nemeckého autoklubu vyhral naftový Volkswagen Passat Variant vyrábaný v Bratislave.",
+   "text": "Nemecký autoklub ADAC preveril v testoch za rok 2026 celkovo 101 áut, z toho vyše polovicu tvorili elektromobily. Napriek tomu vyhralo dieselové kombi so známkou 1,7, najmä vďaka priestoru, dojazdu a vyváženosti. Na delenom druhom mieste skončila aj bratislavská Škoda Superb Combi iV.",
+   "ask": "Prekvapil ťa triumf nafty nad elektromobilmi?",
+   "image2": "images/motoradar-25ed16fe-2.jpg",
+   "caption": "Prekvapil ťa triumf nafty nad elektromobilmi?\n\nZdroj: startstop.sk\n\n#adac #passat #volkswagen #bratislava #auta",
+   "ai": true
+  },
+  "motoradar-88c33d77": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798886925.931094,
+   "link": "https://www.thesupercarblog.com/rare-bmw-m1-owned-by-pink-floyd-co-founder-roger-waters-goes-on-sale/",
+   "site": "thesupercarblog.com",
+   "image": "images/motoradar-88c33d77.jpg",
+   "kicker": "Klasika",
+   "headline": "BMW M1 po Rogerovi Watersovi je na predaj",
+   "sub": "Vzácne kupé z roku 1980 vlastnil vyše 42 rokov. Teraz stojí 799 900 dolárov.",
+   "text": "Ide o jeden z iba 399 cestných kusov, ktoré kedy vznikli, a jeden z 59 v modrej farbe Blau. Poháňa ho 3,5-litrový radový šesťvalec s manuálnou prevodovkou a pohonom zadných kolies. Na tachometri svieti len 15 772 km a auto sa momentálne ponúka v americkom Missouri.",
+   "ask": "Kúpil by si si radšej takúto legendu, alebo nové superauto?",
+   "image2": "images/motoradar-88c33d77-2.jpg",
+   "caption": "Kúpil by si si radšej takúto legendu, alebo nové superauto?\n\nZdroj: thesupercarblog.com\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0\n\n#bmwm1 #pinkfloyd #klasika #auto #motoradar",
+   "photo": 67788381,
+   "credit": "Ilustračné foto: Matti Blume, CC BY-SA 4.0",
+   "ai": false
   }
  },
  "seen": {
@@ -1171,7 +1223,11 @@
   "5204b165024e9149": 1798817924.1547928,
   "336d8d6306602c7b": 1798817939.2477648,
   "f3488d8dd76221ca": 1798817951.1407325,
-  "44c6a27759992b34": 1798818253.247118
+  "44c6a27759992b34": 1798818253.247118,
+  "52dfac3b5e520200": 1798886024.897122,
+  "532ab4eea4309c41": 1798886330.2664585,
+  "25ed16fee450d3d9": 1798886416.0380049,
+  "88c33d77495824a5": 1798886940.500097
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -1186,7 +1242,7 @@
  },
  "auto": 1798885866.67431,
  "ai": {
-  "day": "2027-01-01",
-  "used": 616
+  "day": "2027-01-02",
+  "used": 154
  }
 }
