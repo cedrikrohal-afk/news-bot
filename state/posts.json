@@ -1083,7 +1083,7 @@
   },
   "motoradar-532ab4ee": {
    "page": "motoradar",
-   "status": "sending",
+   "status": "published",
    "made": 1798886315.2281103,
    "link": "https://www.autoviny.sk/novinky/2820883/dialnicu-d1-rozsiria-na-8-pruhov",
    "site": "autoviny.sk",
@@ -1103,7 +1103,7 @@
    "tries": 0,
    "sent_at": 1798887733.271424,
    "buffer_id": "6b38d92a6f411e80c7017e85",
-   "asked": 1798887885.8365376
+   "asked": 1798888561.8191142
   },
   "motoradar-25ed16fe": {
    "page": "motoradar",
