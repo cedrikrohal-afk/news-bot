@@ -1083,7 +1083,7 @@
   },
   "motoradar-532ab4ee": {
    "page": "motoradar",
-   "status": "publishing",
+   "status": "sending",
    "made": 1798886315.2281103,
    "link": "https://www.autoviny.sk/novinky/2820883/dialnicu-d1-rozsiria-na-8-pruhov",
    "site": "autoviny.sk",
@@ -1100,7 +1100,9 @@
    "ai": false,
    "tg_text": "MotoRadar\n\nDruhá etapa rozšírenia diaľnice D1 na osem pruhov má trvať do júna 2030. Vodiči sa musia pripraviť na obmedzenia, keďže práce pôjdu za plnej premávky. V projektových údajoch sa spomína návrhová rýchlosť 120 km/h, no o finálnom limite po dokončení sa ešte nerozhodlo.\n\nJazdíš tadiaľto často?\n\nZdroj: autoviny.sk\n\nIlustračné foto: Seighean ( talk ), Public domain, Wikimedia Commons, orezané\n\n#dialnica #d1 #doprava #slovensko #senec\n\n🔎 https://www.autoviny.sk/novinky/2820883/dialnicu-d1-rozsiria-na-8-pruhov",
    "tg_id": 83,
-   "tries": 0
+   "tries": 0,
+   "sent_at": 1798887733.271424,
+   "buffer_id": "6b38d92a6f411e80c7017e85"
   },
   "motoradar-25ed16fe": {
    "page": "motoradar",
