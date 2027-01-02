@@ -1150,6 +1150,56 @@
    "sent_at": 1798887657.207516,
    "buffer_id": "6b38d8de6f411e80c7011c4b",
    "asked": 1798887868.5973384
+  },
+  "motoradar-1828fc87": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798904383.5065093,
+   "link": "https://www.autozurnal.com/vw-id-polo-exceloval-v-teste-bezpecnosti",
+   "site": "autozurnal.com",
+   "image": "images/motoradar-1828fc87.jpg",
+   "kicker": "Bezpečnosť",
+   "headline": "VW ID. Polo má 5 hviezdičiek z Euro NCAP",
+   "sub": "Základná verzia Trend s balíkom a vyššie výbavy uspeli v prísnejšom teste pre rok 2026.",
+   "text": "Elektrický VW ID. Polo obstál v sprísnených bezpečnostných testoch Euro NCAP. Základná verzia Trend za 24 990 € má so sériovou výbavou štyri hviezdičky a s voliteľným asistenčným balíkom päť. Výbavy Life, Style aj športová verzia GTI majú potrebné asistenčné systémy už v sérii.",
+   "ask": "Ktorý bezpečnostný asistent v aute ti príde najužitočnejší?",
+   "image2": "images/motoradar-1828fc87-2.jpg",
+   "caption": "Ktorý bezpečnostný asistent v aute ti príde najužitočnejší?\n\nZdroj: autozurnal.com\n\nIlustračné foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons, orezané\nhttps://creativecommons.org/licenses/by-sa/4.0/deed.en\n\n#vwidpolo #euroncap #bezpecnost #elektromobil #motoradar",
+   "photo": 179207711,
+   "credit": "Ilustračné foto: Matti Blume, CC BY-SA 4.0",
+   "ai": false
+  },
+  "motoradar-83747a1e": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798904750.5813236,
+   "link": "https://www.startstop.sk/spravy/news/173338/nema-ich-kto-kupovat-stellantis-zastavuje-vyrobu-ma-plne-parkoviska-nepredanych-aut/",
+   "site": "startstop.sk",
+   "image": "images/motoradar-83747a1e.jpg",
+   "kicker": "Výroba áut",
+   "headline": "Stellantis zastaví výrobu v Rennes",
+   "sub": "Fabrika bude stáť celý február pre plné sklady nepredaných SUV Citroën C5 Aircross.",
+   "text": "Koncern Stellantis oznámil, že vo februári nevyrobí v závode v Rennes ani jedno auto. Sklady modelu Citroën C5 Aircross sú plné a zásoby stačia na sto dní predaja. Automobilka tak reaguje na slabý dopyt a prispôsobuje produkciu trhu.",
+   "ask": "Myslíš, že vysoké zásoby prinesú výraznejšie zľavy pre kupujúcich?",
+   "image2": "images/motoradar-83747a1e-2.jpg",
+   "caption": "Myslíš, že vysoké zásoby prinesú výraznejšie zľavy pre kupujúcich?\n\nZdroj: startstop.sk\n\n#stellantis #citroen #vyroba #automobilky #novinky",
+   "ai": true
+  },
+  "motoradar-c300c0ff": {
+   "page": "motoradar",
+   "status": "draft",
+   "made": 1798904836.6910586,
+   "link": "https://www.carscoops.com/2359158/audi-level-4-autonomy-germany/",
+   "site": "carscoops.com",
+   "image": "images/motoradar-c300c0ff.jpg",
+   "kicker": "Autonómne autá",
+   "headline": "Audi môže v Nemecku testovať úroveň 4",
+   "sub": "Nemecký úrad KBA schválil skúšky autonómnej jazdy na diaľniciach do rýchlosti 130 km/h.",
+   "text": "Audi dostalo povolenie testovať pokročilý systém autonómneho riadenia úrovne 4 na nemeckých diaľniciach. Prototypy vyvinuté so softvérovou firmou Cariad môžu jazdiť samy rýchlosťou do 130 km/h. Systém dokáže prevziať kontrolu aj v prípade, že vodič náhle nemôže šoférovať.",
+   "ask": "Trúfol by si si pustiť volant pri diaľničnej rýchlosti?",
+   "image2": "images/motoradar-c300c0ff-2.jpg",
+   "caption": "Trúfol by si si pustiť volant pri diaľničnej rýchlosti?\n\nZdroj: carscoops.com\n\n#audi #autonomnejazda #nemecko #technologie #auta",
+   "ai": true
   }
  },
  "seen": {
@@ -1245,7 +1295,12 @@
   "52dfac3b5e520200": 1798886024.897122,
   "532ab4eea4309c41": 1798886330.2664585,
   "25ed16fee450d3d9": 1798886416.0380049,
-  "88c33d77495824a5": 1798886940.500097
+  "88c33d77495824a5": 1798886940.500097,
+  "80cf8ec607878d33": 1798903944.4558938,
+  "b4f14a91760a3497": 1798903944.4559155,
+  "1828fc875f9cccab": 1798904385.6393764,
+  "83747a1e54df9a36": 1798904836.499651,
+  "c300c0ff944d4850": 1798904912.9484358
  },
  "warned": {
   "no-ai-20261225": 1798219237.5884285,
@@ -1261,6 +1316,6 @@
  "auto": 1798903866.1905532,
  "ai": {
   "day": "2027-01-02",
-  "used": 154
+  "used": 308
  }
 }
